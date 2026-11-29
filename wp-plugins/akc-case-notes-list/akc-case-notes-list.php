@@ -30,3 +30,14 @@ function akc_cnl_add( $html ) {
 	return substr( $html, 0, $at ) . $li . substr( $html, $at );
 }
 add_filter( 'w3tc_process_content', 'akc_cnl_add', 999 );
+
+
+/* Sitewide: other code prints a fixed long title for the Fursungi Atrocities Act note.
+   Keep it in line with the order (a Section 14A appeal, not an anticipatory bail application). */
+add_filter( 'w3tc_process_content', function ( $html ) {
+	return str_replace(
+		'Anticipatory Bail under the SC/ST (Atrocities) Act — Applicant Not Named in FIR, Omnibus Allegations',
+		'Protection from Arrest in a Section 14A Appeal under the SC/ST (Atrocities) Act — Applicant Not Named in FIR, Omnibus Allegations',
+		$html
+	);
+}, 999 );

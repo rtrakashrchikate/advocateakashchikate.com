@@ -48,15 +48,15 @@ add_filter( 'the_content', function( $content ) {
 function akc_af_related_map() {
     return [
         'anticipatory-bail' => [
-            'orders' => [ 'anticipatory-bail-witness-made-accused-parity-bhc-kolhapur-2026', 'anticipatory-bail-section-132-bns-public-servant-bhc-kolhapur-2026', 'anticipatory-bail-sc-st-act-bhc-2025-sayyed', 'interim-protection-eow-financial-fraud-bhc-2025' ],
+            'orders' => [ 'interim-protection-cheating-sale-deed-adjoining-owner-bhc-aurangabad-2026', 'anticipatory-bail-witness-made-accused-parity-bhc-kolhapur-2026', 'anticipatory-bail-section-132-bns-public-servant-bhc-kolhapur-2026', 'anticipatory-bail-sc-st-act-bhc-2025-sayyed', 'interim-protection-eow-financial-fraud-bhc-2025' ],
             'guides' => [ 'how-to-get-anticipatory-bail-pune', 'bombay-high-court-lawyer-pune' ],
         ],
         'bail-application' => [
-            'orders' => [ 'attempt-murder-arms-act-bail-bhc-2025', 'child-trafficking-bail-section-370-bhc-2025', 'murder-bail-granted-after-4-years-bhc-2025' ],
+            'orders' => [ 'attempt-murder-arms-act-bail-bhc-2025', 'child-trafficking-bail-section-370-bhc-2025', 'murder-bail-granted-after-4-years-bhc-2025', 'bail-surety-reduced-unable-to-furnish-surety-bhc-db-2026' ],
             'guides' => [ 'bombay-high-court-lawyer-pune' ],
         ],
         'criminal-appeals-suspension-of-sentence' => [
-            'orders' => [ 'murder-sentence-suspended-bail-bhc-db-2025-jamdade', 'murder-conviction-bail-women-co-accused-bhc-db-2025', 'murder-conviction-bail-rejected-bhc-db-2025', 'murder-conviction-altered-304-sentence-reduced-bhc-db-2025', 'pocso-conviction-bail-pending-appeal-bhc-2025' ],
+            'orders' => [ 'murder-sentence-suspended-bail-bhc-db-2025-jamdade', 'bail-surety-reduced-unable-to-furnish-surety-bhc-db-2026', 'murder-conviction-bail-women-co-accused-bhc-db-2025', 'murder-conviction-bail-rejected-bhc-db-2025', 'murder-conviction-altered-304-sentence-reduced-bhc-db-2025', 'pocso-conviction-bail-pending-appeal-bhc-2025' ],
             'guides' => [ 'bombay-high-court-lawyer-pune' ],
         ],
         'sessions-trial-defence' => [

@@ -8,7 +8,7 @@ function akc_ca_takeaways_map() {
     'Section 18 of the Atrocities Act bars anticipatory bail, but after <em>Prathvi Raj Chauhan v. Union of India</em> (2020) the bar does not apply where the FIR does not make out a prima facie case against the applicant.',
     'Read the FIR closely: if you are not named, or the caste-based abuse is attributed to "all accused" without saying who said what, that is the point to build the application on.',
     'The complainant\'s own record and the background dispute (here, a civic work-site quarrel) are relevant to whether the allegation is genuine.',
-    'Since 1 July 2024 the application is filed under Section 482 BNSS (old Section 438 CrPC). If the Special Court refuses, an appeal lies to the High Court under Section 14A of the Atrocities Act.',
+    'The route: anticipatory bail is filed before the Special Court under Section 482 BNSS (old Section 438 CrPC). If it is refused, an appeal lies to the High Court under Section 14A of the Atrocities Act, and the High Court can protect you from arrest while that appeal is pending, as it did here.',
 ],
 'attempt-murder-arms-act-bail-bhc-2025' => [
     'If the Sessions Court rejects bail, a fresh application lies to the High Court; a rejection below is not the end of the road.',
@@ -82,6 +82,19 @@ function akc_ca_takeaways_map() {
     'Parity: once the person facing the main allegation has been granted bail, a co-accused with a smaller role has a strong claim to the same relief. File a copy of that order with your application.',
     'Since 18 August 2025, High Court matters from Kolhapur, Satara, Sangli, Solapur, Ratnagiri and Sindhudurg districts are heard at the Kolhapur circuit bench. The advocate can argue through video conference, as was done in this matter.',
 ],
+'interim-protection-cheating-sale-deed-adjoining-owner-bhc-aurangabad-2026' => [
+    'In a cheating FIR over a property sale (Section 318 BNS, old Section 420 IPC), the police often name everyone who signed the deed. Signing as an adjoining owner, a consenting family member or a witness is not the same as buying the property or taking the money.',
+    'Bring the document to the first hearing. The sale deed shows who the purchaser is, who was to pay and in what capacity each person signed; here the Court acted on that reading.',
+    'The prosecution argued collusion because the two applicants were related. At the interim stage the Court went by the deed rather than the relationship.',
+    'Interim protection lasts until the next date, when the prosecution is heard and the application is decided. Attend the police station whenever called; the protection depends on it.',
+    'Cases from Nanded and the rest of Marathwada are heard at the High Court\'s Aurangabad bench.',
+],
+'bail-surety-reduced-unable-to-furnish-surety-bhc-db-2026' => [
+    'A bail order does not get anyone out of jail if the surety cannot be arranged. If money or a local surety is the problem, tell your lawyer at once so the court can be approached.',
+    'The Supreme Court\'s directions in SMWP (Criminal) No. 4 of 2021 deal with prisoners who stay in custody despite being granted bail. The court can call for a report through the District Legal Services Authority and reduce or relax the surety.',
+    'The report looks at the prisoner\'s real socio-economic condition and is prepared with the District Probation Officer. Keep papers on income and family circumstances ready.',
+    'Reduced does not mean waived. Here the bond had to be furnished within four weeks of release, failing which the trial court could send him back to custody.',
+],
     ];
 }
 
@@ -98,6 +111,8 @@ function akc_ca_sources_map() {
 'murder-conviction-altered-304-sentence-reduced-bhc-db-2025' => [ [ '106227816', 'Cr. Appeal No. 326 of 2025, judgment dated 20 August 2025' ] ],
 'murder-conviction-bail-women-co-accused-bhc-db-2025' => [ [ '101971197', 'IA No. 2185 of 2025 in Cr. Appeal No. 635 of 2025, order dated 4 July 2025' ] ],
 'anticipatory-bail-section-132-bns-public-servant-bhc-kolhapur-2026' => [ [ '71041507', 'Cr. Anticipatory Bail Application No. 476 of 2026, order dated 24 August 2026' ] ],
+'interim-protection-cheating-sale-deed-adjoining-owner-bhc-aurangabad-2026' => [ [ '112131669', 'Anticipatory Bail Application No. 1779 of 2026 (Aurangabad), order dated 15 September 2026' ] ],
+'bail-surety-reduced-unable-to-furnish-surety-bhc-db-2026' => [ [ '6380576', 'IA No. 854 of 2026 in Cr. Appeal No. 714 of 2025, order dated 4 August 2026' ], [ '139284503', 'Earlier order granting bail: IA No. 2522 of 2025, order dated 20 September 2025' ] ],
 'anticipatory-bail-witness-made-accused-parity-bhc-kolhapur-2026' => [ [ '5926085', 'Cr. Anticipatory Bail Application No. 497 of 2026, order dated 22 September 2026' ] ],
     ];
 }
