@@ -1,0 +1,1 @@
+{"result":{"id":"b1943ef1036ea9dcd66ee83b908ee900","name":"_dmarc.advocateakashchikate.com","type":"TXT","content":"\"v=DMARC1; p=none\"","proxiable":false,"proxied":false,"ttl":1,"settings":{},"meta":{},"comment":null,"tags":[],"created_on":"2026-10-07T11:28:21.735563Z","modified_on":"2026-10-07T11:28:21.735563Z"},"success":true,"errors":[],"messages":[]}
