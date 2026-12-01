@@ -1,0 +1,7 @@
+/* One-time W3 Total Cache flush. Deactivate after it runs. */
+add_action( 'init', function () {
+	if ( get_option( 'akc_w3tc_flush_0' ) ) return;
+	if ( function_exists( 'w3tc_flush_all' ) ) w3tc_flush_all();
+	if ( function_exists( 'w3tc_pgcache_flush' ) ) w3tc_pgcache_flush();
+	update_option( 'akc_w3tc_flush_0', time() );
+}, 99 );

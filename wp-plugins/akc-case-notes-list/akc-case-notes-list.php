@@ -41,3 +41,13 @@ add_filter( 'w3tc_process_content', function ( $html ) {
 		$html
 	);
 }, 999 );
+
+
+/* Sitewide: another plugin labels the Hindi anticipatory-bail page as Marathi in its hreflang tags. Correct it to hi-IN. */
+add_filter( 'w3tc_process_content', function ( $html ) {
+	return str_replace(
+		'hreflang="mr-IN" href="https://advocateakashchikate.com/agrim-jamanat-anticipatory-bail-hindi-pune/"',
+		'hreflang="hi-IN" href="https://advocateakashchikate.com/agrim-jamanat-anticipatory-bail-hindi-pune/"',
+		$html
+	);
+}, 999 );
