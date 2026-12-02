@@ -11,3 +11,9 @@
 
 Not changed on purpose: /legal-fees-consultation/ (fee page; still says first consultation free and lists ₹ figures; owner decision).
 Re-crawl after changes: backups/v15-before-week1/crawl-after-week1.json (170/170 200; 0 pages with rating line, 24/7, "years experience", "WhatsApp Emergency").
+
+## P5 website email (2 Dec 2026)
+- Before: wp_mail → "SMTP Error: Could not authenticate."
+- Reset claude@ mailbox password on the server to the wp-config WPMS_SMTP_PASS value (temporary admin-only REST helper in snippet 27; password never returned; helper emptied and route now 404).
+- After: wp_mail test sent OK; Contact Form 7 form 2561 test enquiry ("TEST - website form check") returned mail_sent.
+- Flamingo 2.6.4 installed and active: every form entry is also stored in WordPress (Flamingo → Inbound Messages). Undo: deactivate Flamingo.
