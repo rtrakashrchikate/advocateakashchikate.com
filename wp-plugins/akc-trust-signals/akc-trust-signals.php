@@ -6,6 +6,7 @@
  * 2. A "Recent results at the Bombay High Court" strip from the case_result posts, at the end
  *    of service pages (matched to the topic where possible) and above the homepage FAQ.
  * Deactivate this snippet to remove both.
+ * DEC 2026: both outputs disabled (early return '') after Rule 36 review. Remove the two return lines to restore.
  */
 if ( ! defined( 'AKC_TS_RATING' ) ) {
 	define( 'AKC_TS_RATING', '5.0' );
@@ -15,12 +16,14 @@ if ( ! defined( 'AKC_TS_RATING' ) ) {
 
 if ( ! function_exists( 'akc_ts_rating_html' ) ) {
 	function akc_ts_rating_html( $extra_class = '' ) {
+		return ''; // Dec 2026 (P3, owner approved 2 Dec): rating line removed for Bar Council Rule 36.
 		return '<p class="akc-rating ' . esc_attr( $extra_class ) . '"><a href="' . esc_url( AKC_TS_URL ) . '" target="_blank" rel="noopener">'
 			. '<span class="akc-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> '
 			. esc_html( AKC_TS_RATING ) . ' on Google &middot; ' . intval( AKC_TS_COUNT ) . ' reviews</a></p>';
 	}
 
 	function akc_ts_results( $slug_hint = '' ) {
+		return ''; // Dec 2026 (P4e, owner approved 2 Dec): results strip removed; case notes stay at /case-results/.
 		$map = array(
 			'anticipatory-bail'                       => array( 'anticipatory', 'interim-protection' ),
 			'bail-application'                        => array( 'bail-granted', 'attempt-murder', 'trafficking' ),
