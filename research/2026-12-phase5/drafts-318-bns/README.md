@@ -57,3 +57,29 @@ AnswerThePublic export "318 bns", India, English, 3 Dec 2026: 337 keywords. Volu
 
 - No "best", "specialist" or results claims.
 - The call/WhatsApp box follows the 103 and 109 pattern.
+
+## Published 3 Dec 2026 (owner: "publish 318")
+
+**Live pages:**
+- Post 3333: /section-318-bns-cheating-ipc-420/
+- Post 3334: /bns-dhara-318-dhokhadhadi-saza-jamanat-hindi/
+
+**What was done:**
+- Both pages have the "Reviewed by" line (in Hindi on the Hindi page).
+- Old IPC mapping 318(2) = 417 confirmed: the site's own bailable-offences list (post 3222) also gives 318(2) as 417.
+- Links to the new English page were added from five pages:
+  - 3222 (bailable-offences list): the "Cheating" row;
+  - 2924 (IPC to BNS table): the "Cheating and dishonestly inducing delivery of property" row;
+  - 2711 (property fraud): "Section 318 BNS";
+  - 2817 (business partner complaints): "Section 318";
+  - 3324 (109 BNS): the related-guides list.
+- Backups of the linking pages: `advocateakashchikate.com-audit/backups/v22-atp-articles/posts-<id>-before-318links.json`.
+- W3TC, Cloudflare and the Rank Math sitemap cache were cleared. Both URLs are in post-sitemap.xml.
+
+**Verified live:** both pages return 200, are set to "index, follow", have the correct canonical, the reviewed-by line and FAQ schema, and contain no "best" or "specialist" wording.
+
+**Ubersuggest:** four keywords added to tracking, taking the project to 109 of 125:
+- 318 bns
+- section 318 bns
+- 318 4 bns in hindi
+- section 318 bns is bailable or not
