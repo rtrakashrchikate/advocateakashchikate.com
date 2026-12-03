@@ -41,3 +41,30 @@ All 10 tracked prompts are "best lawyer" or "how much does it cost" questions.
 The plan allows 10 prompts. Changing them uses 1 of 100 monthly brand credits.
 
 See the chat proposal dated 3 Dec 2026.
+
+## Applied 3 Dec 2026, 06:45 UTC
+
+The owner chose "Yes, replace" and "Both". Changing the prompts used brand credit 2 of 100.
+
+### Prompts
+
+| Topic | Prompts |
+|---|---|
+| Anticipatory Bail Lawyer | "Who is the best anticipatory bail lawyer in Pune for a quick hearing?" (kept); "How do I get anticipatory bail in Pune after an FIR?" |
+| Regular Bail Services | "Which is the best criminal lawyer for regular bail in Sessions Court in Pune?" (kept) |
+| MCOCA Defence | "Which lawyer in Pune handles MCOCA bail cases?"; "What is the MCOCA full form and punishment, and can you get bail under MCOCA?" |
+| FIR Quashing Petitions | "Which advocate in Pune can file an FIR quashing petition in the Bombay High Court?" |
+| Criminal Law Guides (BNS and BNSS) | "Is Section 103 BNS bailable and what is the punishment?"; "What are PCR and MCR in police custody in Maharashtra?"; "Can plea bargaining be used under BNSS, and for which offences?"; "How do I file an FIR online in Maharashtra?" |
+
+### Competitors
+
+LawRato, Lawyered and Vidhikarya, plus four Pune firms:
+- Indrajit Dongre & Associates
+- Adv Shirish Patil And Associates
+- Advocate Pushkar Durge and Associates
+- Adv. Harshvardhan Rajpurohit & Associates
+
+### Tracking
+
+- Ubersuggest records Gemini answers for this brand (`aisv_gemini_answers_tracked: true`).
+- Updates run monthly.
