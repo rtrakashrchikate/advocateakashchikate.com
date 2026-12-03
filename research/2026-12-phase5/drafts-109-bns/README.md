@@ -1,0 +1,56 @@
+# Section 109 BNS drafts (3 Dec 2026): WordPress drafts 3324 (English) and 3325 (Hindi)
+
+**Status: DRAFT. Not published.** They need the owner's review.
+
+## Keyword input
+
+AnswerThePublic export "109 bns", India, English, 3 Dec 2026 (uploaded by the owner). Volumes are ESTIMATED, from AnswerThePublic/Ubersuggest.
+
+| Keyword | Volume | Covered by |
+|---|---|---|
+| 109 bns in hindi | 12.1K | Hindi page |
+| 109 1 bns in hindi | 9.9K | Hindi page |
+| section 109 bns | 2.4K | English page |
+| 109 bns in ipc | 1.6K | Old/new table on both pages |
+| 109 1 bns in hindi punishment | 1.0K | Hindi page |
+| 109 2 bns in hindi | 880 | Hindi page |
+| 109 bns punishment | 720 | Both pages |
+| 109 1 bns in ipc | 720 | Old/new table on both pages |
+| 109 bns bailable or not | 480 | Classification table and FAQ |
+| 109 of bns | 480 | English page |
+| 109 bns triable by which court / to ipc | 260 each | Classification table and FAQ |
+| 109 bns in marathi / bns 109 1 in marathi | 260 each | Not covered. A Marathi page is a later option. |
+
+**Long-tail questions:**
+- compoundable, cognizable, chargesheet time, "109 r/w 3(5)", "109 vs 110", "bail judgement";
+- the 13 ChatGPT prompts in the export, including ingredients, no injury, settlement and defences.
+
+These are answered in the H2 sections and the FAQs.
+
+## Legal sources (all VERIFIED)
+
+- **BNS s.109(1)–(2) text and illustrations; s.110; s.3(5):** Indian Kanoon doc 149679501.
+- **BNSS First Schedule rows for 109(1), 109(1) where hurt is caused, and 109(2):** "Cognizable. Non-bailable. Court of Session". Indian Kanoon doc 91117739.
+- **BNSS sections:**
+  - s.359 compounding table: s.109 is not listed;
+  - s.480(1)(i);
+  - s.482(4), which excludes only s.65 and s.70(2);
+  - s.187(3).
+- ***State of M.P. v. Laxmi Narayan* (5 March 2019), para 29.6, on settlement in s.307 cases:** Indian Kanoon doc 149247382.
+
+## Bar Council Rule 36
+
+- No "best", "specialist", ratings or results claims.
+- The call/WhatsApp box follows the pattern already on the 103 BNS page.
+- The Hindi box does not promise replies "at any time".
+
+## Before publishing
+
+1. The owner reviews both drafts.
+2. Add the "Reviewed by Adv. Akash R. Chikate (MAH/4681/2020) on <date>" line.
+3. Add featured images with alt text.
+4. Publish the pair together, then add links:
+   - from the 103 BNS pages (the Hindi 103 page already has a section on 103 vs 109);
+   - from the bailable-offences list;
+   - from the CrPC–BNSS table.
+5. Track "section 109 bns" and "109 bns in hindi" in Ubersuggest.
