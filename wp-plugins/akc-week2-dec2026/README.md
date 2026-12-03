@@ -27,3 +27,5 @@ Owner approvals: "Q1–Q8 yes", "titles ok", fees "yes" (remove), specialist "yo
 - Two older copies are still readable: .htaccess.akc-bak-20261113192023 and .htaccess.bk. Deleting them needs the owner's OK.
 
 Update 3 Dec (owner OK "delete the old copies"): .htaccess.akc-bak-20261113192023 and .htaccess.bk deleted; both now 404; no other .htaccess copies remain; site 200.
+
+Update 3 Dec (owner request "Ubersuggest SEO Tools add this to wordpress site"): installed and activated the WordPress.org plugin ubersuggest-seo-tools 1.2.2 (author devneilpatel). Admin-only; nothing is added to public pages (homepage 200, 0 Ubersuggest references in public HTML). Its AI "fixes" write titles, meta descriptions and H1s only when Apply is clicked; review each one against Rank Math titles and Bar Council Rule 36 before applying. Undo: deactivate the plugin.
