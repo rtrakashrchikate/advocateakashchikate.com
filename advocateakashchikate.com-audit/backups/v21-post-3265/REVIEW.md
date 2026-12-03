@@ -54,3 +54,58 @@ No "best", "specialist", rating or testimonial wording was found.
 ## Backups
 
 `posts-3265.json` and `posts-3221.json` in this folder.
+
+## Applied 3 Dec 2026
+
+Owner chose "Keep today's, retire 30 Nov" and "Yes, fix all".
+
+### 1. Merge into post 3265
+
+The parts unique to post 3221 were moved into post 3265:
+- the "decision in four questions" table, covering the s.35(3) 7-year rule and s.480(1)(i);
+- *Sushila Aggarwal* (2020);
+- the MCOCA s.21(3) exclusion, previously approved on 3221;
+- the "From our practice" case-note box;
+- the stricter NDPS and MCOCA tests for regular bail;
+- the detail on s.479 (half, or one-third for a first-time offender; VERIFIED against the BNSS);
+- the *Satender Kumar Antil* section;
+- the common-mistakes list, including *Kusha Duruka*;
+- five FAQs;
+- the contact line.
+
+### 2. Fixes to post 3265
+
+**Links**
+- The two internal nofollow / new-tab links are now normal links.
+- The taxmann, iPleaders and SC Observer links now point to the site's own explainers:
+  - the s.482 explainer;
+  - /practice-areas/bail-application/;
+  - the default-bail guide.
+
+**Other**
+- A line linking to the practice pages and the bailable-offences list was added.
+- Added: "Reviewed by Adv. Akash R. Chikate (MAH/4681/2020) on 3 December 2026".
+- The hand-coded Article and FAQPage JSON-LD was removed. Rank Math's BlogPosting schema remains.
+- The Rank Math focus keywords now include "which bail after fir" and "bail vs anticipatory bail".
+- Media 3264 has alt text: "Decision guide: which bail to apply for after an FIR under the BNSS".
+
+### 3. Post 3221: draft and redirect
+
+- Post 3221 was set to **draft**.
+- Snippet 33 (`wp-plugins/akc-redirects-dec2026/redirect-3221-to-3265.php`) sends /bail-or-anticipatory-bail-which-to-apply-after-fir/ to the new URL with a **301**. VERIFIED: it returns 301 to the new URL.
+
+### 4. Internal links repointed
+
+Eight posts now link to the new URL instead of the old one: 3223, 3222, 3085, 3068, 3067, 2710, 2594 and 2585. Backups are `posts-<id>-before-link.json`.
+
+### 5. Caches and sitemap
+
+- W3TC and Cloudflare were flushed.
+- The Rank Math sitemap cache was cleared once, using temp snippet 27, which was then emptied and deactivated.
+- post-sitemap.xml now lists the new URL and not the old one.
+
+### Undo
+
+1. Deactivate snippet 33.
+2. Publish post 3221 again.
+3. Restore post 3265 and the eight posts from the backup JSON in this folder.
