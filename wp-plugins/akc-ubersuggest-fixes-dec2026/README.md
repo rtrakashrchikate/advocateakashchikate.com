@@ -14,3 +14,8 @@
 **Backups:** advocateakashchikate.com-audit/backups/v18-ubersuggest-fixes/
 
 **Undo:** deactivate snippet 32; restore the page and the meta from the backups.
+
+**Update 3 Dec 2026** (owner: "Solve all the issues"): the BNS 103 pair was also shortened. It had been held for measurement.
+- Post 2710: "Section 103(1) BNS (IPC 302): Punishment, Bailable or Not" (57 characters).
+- Post 2923: "धारा 103(1) BNS क्या है? सज़ा और जमानत | 103 BNS in Hindi" (57 characters).
+- Backups: posts-2710-before-title.json, posts-2923-before-title.json. The measurement baseline for these two pages restarts on 3 Dec.
