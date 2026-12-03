@@ -54,3 +54,31 @@ These are answered in the H2 sections and the FAQs.
    - from the bailable-offences list;
    - from the CrPC–BNSS table.
 5. Track "section 109 bns" and "109 bns in hindi" in Ubersuggest.
+
+## Published 3 Dec 2026 (owner: "publish 109")
+
+**Live pages:**
+- Post 3324: /section-109-bns-attempt-to-murder-ipc-307/
+- Post 3325: /bns-dhara-109-hatya-ka-prayas-jamanat-saza-hindi/
+
+**What was done:**
+- Both pages have a "Reviewed by Adv. Akash R. Chikate (MAH/4681/2020) on 3 December 2026" line; the Hindi page has it in Hindi.
+- Links to the new pages were added from four pages:
+  - 2710 (103 BNS English): the "Attempt to murder" row of the comparison table;
+  - 2923 (103 BNS Hindi): the "धारा 109 (पुरानी 307)" item;
+  - 3222 (bailable-offences list): the "Attempt to murder" row;
+  - 2924 (CrPC to BNSS table): the "Attempt to murder" row.
+- Backups of those four pages: `advocateakashchikate.com-audit/backups/v22-atp-articles/posts-<id>-before-109links.json`.
+- W3TC, Cloudflare and the Rank Math sitemap cache were cleared. Both URLs are in post-sitemap.xml.
+
+**Verified live:** both pages return 200, are set to "index, follow", have the correct canonical, have FAQ schema, and contain no "best" or "specialist" wording.
+
+**Ubersuggest:** four keywords added to tracking, taking the project to 105 of 125:
+- section 109 bns
+- 109 bns in hindi
+- 109 1 bns in hindi
+- 109 bns bailable or not
+
+**Still to do:**
+- Featured images; neither page has one yet.
+- An optional Marathi version (about 260 searches a month).
