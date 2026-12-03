@@ -68,3 +68,31 @@ LawRato, Lawyered and Vidhikarya, plus four Pune firms:
 
 - Ubersuggest records Gemini answers for this brand (`aisv_gemini_answers_tracked: true`).
 - Updates run monthly.
+
+## First results for the new prompts (3 Dec 2026, checked 08:47 UTC)
+
+All results below are VERIFIED Ubersuggest output from ChatGPT, one answer per prompt. No Gemini or Google AI Overview answers were recorded.
+
+### "Lawyer in Pune" prompts
+
+| Prompt | ChatGPT answer | Page cited | Ubersuggest count |
+|---|---|---|---|
+| Best anticipatory bail lawyer in Pune | named **#1** | /practice-areas/anticipatory-bail/ | 100% |
+| Lawyer in Pune for MCOCA bail cases | named **#1**, as "Adv. Akash R. Chikate" | /practice-areas/mcoca-defence/ | 0%: name variant not matched |
+| Advocate in Pune for FIR quashing in Bombay HC | named **#1**, as "Adv. Akash R. Chikate" | homepage and /practice-areas/fir-quashing/ | 0%: name variant not matched |
+| Best lawyer for regular bail, Pune Sessions Court | not named | — | 0% |
+
+- The regular-bail answer named Indrajit Dongre, Abhijeet Kasbekar, Pushkar Durge and Shirish Patil.
+- The site's own page for this, /practice-areas/bail-application/, was not cited.
+
+### Legal-question prompts
+
+The six legal-question prompts are anticipatory bail after an FIR, MCOCA full form, 103 BNS, PCR/MCR, plea bargaining and online FIR. None of these answers cites the site. ChatGPT searched for "official text" and cited only primary sources:
+- indiacode.nic.in
+- sci.gov.in
+- bprd.mha.gov.in
+- mahapolice.gov.in
+- legislations.in
+- casemine.com
+
+**Fix needed in the Ubersuggest app (owner):** add "Adv. Akash R. Chikate" and "Akash Chikate" as aliases of the brand. Ubersuggest would then count the MCOCA and FIR-quashing mentions. Real visibility is 3 of 10 prompts, each at #1, not the 1 of 10 Ubersuggest reports.
