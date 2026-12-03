@@ -25,3 +25,5 @@ Owner approvals: "Q1–Q8 yes", "titles ok", fees "yes" (remove), specialist "yo
 
 - During Q2, a backup copy of .htaccess was web-readable; it was deleted within minutes and now returns 404.
 - Two older copies are still readable: .htaccess.akc-bak-20261113192023 and .htaccess.bk. Deleting them needs the owner's OK.
+
+Update 3 Dec (owner OK "delete the old copies"): .htaccess.akc-bak-20261113192023 and .htaccess.bk deleted; both now 404; no other .htaccess copies remain; site 200.
