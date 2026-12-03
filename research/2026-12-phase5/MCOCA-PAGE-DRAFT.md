@@ -63,3 +63,20 @@ For example: "A yes, B1 yes, B2 soften, B3 add, C [your line], D yes".
 2. **Criminal-defence hub:** links from the top 10 guides, with factual wording only.
 3. **Consumer court guide:** do you want consumer work? (decision J9).
    - If yes, I'll improve the page; it has about 7,000 impressions.
+
+---
+
+## Applied 3 Dec 2026 (owner: "A yes, B1 yes, B2 soften, B3 add, C filed before MCOCA was added, D no")
+
+- **A:** new Rank Math title and description are live.
+- **B1:** "Defence Strategy" bullet now cites s.2(1)(f): a group of two or more persons; no hierarchy required.
+- **B2:** softened to "MCOCA counts charge-sheets filed in respect of the continuing unlawful activity of the syndicate; courts have held these need not all be against the individual accused."
+- **B3 (verified, and changed from the draft):**
+  - My recollection of *Ranjitsing Brahmajeetsing Sharma* (2005) was wrong; that judgment does not deal with s.21(5).
+  - The correct authority is *State of Maharashtra v. Bharat Shanti Lal Shah* (2008) 13 SCC 5 (Indian Kanoon doc 698472). In paras 46–49, the Supreme Court upheld the Bombay High Court striking down the words "or under any other Act" in s.21(5).
+  - The table row now reads: "No bail if the accused was on bail in another MCOCA case on the date of the offence. The words "or under any other Act" were struck down (*State of Maharashtra v. Bharat Shanti Lal Shah*, (2008) 13 SCC 5), so being on bail in a non-MCOCA case does not by itself bar bail."
+  - No other page on the site states the s.21(5) rule.
+- **C:** case note now says the client "had applied for anticipatory bail before MCOCA was added to the case".
+- **D:** closing paragraph kept unchanged.
+- **Backup:** advocateakashchikate.com-audit/backups/v17-mcoca/posts-2595-before.json
+- **Measure:** compare GSC CTR for "mcoca act", "mcoca full form", "what is mcoca act" and "mcoca act punishment". Use 28 days from 4 Dec against the baseline 28 days before 3 Dec.
