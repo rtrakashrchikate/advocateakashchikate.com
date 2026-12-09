@@ -131,3 +131,16 @@ From earlier runs; see BACKLINK-TRIAGE.md and AI-VISIBILITY-BASELINE-3DEC.md.
 - Search Console coverage, CTR and queries: NOT AVAILABLE in this session.
 - Core Web Vitals per URL: only the homepage-level PageSpeed result was available.
 - Off-site citations and NAP consistency across directories: not re-checked in this audit.
+
+## Applied 9 Dec 2026: critical fix 1 (owner: "yes")
+
+**Snippet 24** (renamed "AKC Hindi/Marathi page language + hreflang pairs"; code in `wp-plugins/akc-hindi-lang/akc-hindi-lang.php`; backup at `advocateakashchikate.com-audit/backups/v22-atp-articles/snippet-24-before.json`):
+- Posts 3325 and 3334 are now declared `lang="hi-IN"`.
+- New hreflang pairs, each with en-IN, hi-IN and an x-default pointing to the English page: 3324↔3325 (109) and 3333↔3334 (318).
+- New Marathi hreflang pairs: 3295↔2940 (default bail) and 3285↔2928 (FIR quashing).
+
+**Supporting change:** the `akc_en_slug` meta on posts 2940 and 2928 was updated to the new English slugs, via one-time snippet 27, which was then emptied and deactivated. On its own this did not restore the tags, so the pairs were also added to snippet 24.
+
+**Caches:** W3TC and Cloudflare were flushed.
+
+**VERIFIED live:** all six pages, plus their English partners, now output reciprocal hreflang tags and the correct `lang` attribute.
