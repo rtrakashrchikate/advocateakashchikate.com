@@ -11,6 +11,8 @@ add_action( 'template_redirect', function () {
 		'default-bail-167-crpc-bnss-chargesheet-deadline'    => '/default-bail-bnss-section-187/',                        // post 2605 -> 3295
 		'fir-quashing-bombay-high-court-pune'                => '/quash-fir-india/',                                      // post 2586 -> 3285
 		'how-should-i-reply-to-a-section-35-bnss-notice'     => '/practice-areas/police-notice-section-35-bnss/',         // post 3280 -> practice 2906
+		'bail-after-arrest-pune-guide'                       => '/which-bail-should-i-apply-for-after-an-fir-is-filed/', // post 2594 -> 3265 (10 Dec 2026, owner: "Yes")
+		'498a-domestic-violence-defence-pune'                => '/practice-areas/498a-domestic-violence-defence/',        // post 2588 -> practice 2571 (10 Dec 2026, owner: "Yes")
 	);
 	$path = trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' );
 	if ( isset( $map[ $path ] ) ) {

@@ -42,3 +42,13 @@ Approved by the owner: "Do all". Backups are in `advocateakashchikate.com-audit/
 - **Google Business Profile post** on the Shivajinagar location (locations/2716754342383561910), localPost 8549064221744243493. It covers Bombay High Court bail, anticipatory bail and Section 528 quashing, uses the High Court share photo, and has a "Learn more" button linking to /bombay-high-court-lawyer-pune/ (utm_campaign=gbp_post). Google returned state PROCESSING.
 - **Second listing found.** The same Google account has a second listing, locations/14876344322776914031, "Advocate Akash Chikate" at Pimple Gurav, primary category "Lawyer". The owner should decide whether it is wanted: duplicate listings can split reviews and ranking.
 - **Owner decision, 10 Dec: keep both Google listings** (Shivajinagar and Pimple Gurav). No change made.
+
+## Done 10 Dec (owner: "Yes to both"; no tracking tag on Pimple Gurav; focus on the Shivajinagar listing)
+
+- **Merge: post 2594 into post 3265.** 2594 (/bail-after-arrest-pune-guide/) was merged into 3265. Added "Common bail conditions in Pune courts" and "If you cannot arrange a surety" (personal bond, DLSA, link to 3224). 2594 is now a draft.
+- **Merge: post 2588 into practice page 2571.** 2588 (/498a-domestic-violence-defence-pune/) was merged into practice page 2571. Added "Can a 498A case be settled?" (*B.S. Joshi*, 2003), the free 498A guide download box, and 4 FAQs. 2588 is now a draft.
+- **Testimonials removed.** The 5-star client testimonial blocks were removed from the stored content of 2571 and 2572 (cyber). They were already hidden on the live site, but were removed from the source for BCI Rule 36.
+- **Redirects.** Snippet 33 now has 301s for both old URLs; the repo copy is wp-plugins/akc-redirects-dec2026/redirects.php. Both were checked live and return 301.
+- **Marathi pairing.** Snippet 24 now pairs Marathi post 2930 with practice page 2571 (en-IN/mr-IN/x-default), checked live.
+- **Internal links.** Links were repointed on 11 pages: 3285, 3224, 3222, 3068, 3067, 3066, 3052, 2919, 2930, 2568 and 2565.
+- **GA4 report.** See GA4-LEADS-10DEC.md.

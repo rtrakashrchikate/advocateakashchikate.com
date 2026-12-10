@@ -40,6 +40,7 @@ add_action( 'wp_head', function () {
 	$pairs = [
 		[ 'en' => 3295, 'mr' => 2940 ], // default bail, Section 187 BNSS
 		[ 'en' => 3285, 'mr' => 2928 ], // FIR quashing
+		[ 'en' => 2571, 'mr' => 2930 ], // 498A: English post 2588 merged into practice page 2571 (10 Dec 2026)
 	];
 	$id = (int) get_queried_object_id();
 	foreach ( $pairs as $p ) {
