@@ -82,3 +82,11 @@ Backups are in `advocateakashchikate.com-audit/backups/v24-bhc-keywords/`.
 4. **Post 2919 (Hindi "jamanat kitne din").** Added the FAQ "हाई कोर्ट से जमानत कितने दिन में होती है?" and a link to page 2814.
 
 The W3TC and Cloudflare caches were purged, and the changes were checked on the live site and on mobile (no horizontal scroll).
+5. **Post 3080 (latest quashing judgments).**
+   - **Four new judgments added**, each read in full and checked on Indian Kanoon (quote, citation, bench, date and final order):
+     - *Sudha Rakesh v. State of Karnataka*, Supreme Court, 5 Oct 2026, 2026 INSC 1086 (indiankanoon.org/doc/43406992)
+     - *Piyush Deepak Narlawar v. State of Maharashtra*, Supreme Court, 2 Nov 2026, 2026 INSC 1183 (doc/84013884)
+     - *Rameshlal Keshavdas Manwani v. State of Maharashtra*, Bombay HC Nagpur, 13 Oct 2026 (doc/103156755)
+     - *Roshan Umesh Patil v. State of Maharashtra*, Bombay HC Nagpur, 3 Dec 2026, 2026:BHC-NAG:15915 (doc/84408053)
+   - **Changes to the page:** a new Rank Math title ("Updated Dec 2026"), the FAQs updated, and a WhatsApp/call box added.
+   - **Not used:** news-only candidates whose full judgment text could not be checked.
