@@ -41,3 +41,4 @@ Approved by the owner: "Do all". Backups are in `advocateakashchikate.com-audit/
   - **Visible links between the three pages:** English 2595 links to the Hindi and Marathi pages; Marathi 2934 links to the Hindi page.
 - **Google Business Profile post** on the Shivajinagar location (locations/2716754342383561910), localPost 8549064221744243493. It covers Bombay High Court bail, anticipatory bail and Section 528 quashing, uses the High Court share photo, and has a "Learn more" button linking to /bombay-high-court-lawyer-pune/ (utm_campaign=gbp_post). Google returned state PROCESSING.
 - **Second listing found.** The same Google account has a second listing, locations/14876344322776914031, "Advocate Akash Chikate" at Pimple Gurav, primary category "Lawyer". The owner should decide whether it is wanted: duplicate listings can split reviews and ranking.
+- **Owner decision, 10 Dec: keep both Google listings** (Shivajinagar and Pimple Gurav). No change made.
