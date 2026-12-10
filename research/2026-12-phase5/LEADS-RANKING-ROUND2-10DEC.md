@@ -70,3 +70,11 @@ Approved by the owner: "Do all". Backups are in `advocateakashchikate.com-audit/
 - **Checks.** Both pages were checked live and on mobile (no horizontal page scroll).
 
 - **Owner decision, 10 Dec:** do not work on Section 138 / cheque bounce for now.
+
+## Published 10 Dec, later (owner: "Yes")
+
+- **Hindi Section 528 BNSS page: post 3425**, /dhara-528-bnss-hindi-fir-radd-482-crpc/, category Criminal Law.
+  - **Target searches:** "section 528 bnss in hindi" (210 a month), "under section 528 bnss in hindi" (30) and "528 bnss kya hai", from AnswerThePublic (ESTIMATED).
+  - **Legal content:** taken from the facts already verified for English page 3069 and judgments page 3080 (Bhajan Lal, Gian Singh, Neeharika, Pradnya Pranjal Kulkarni). The bare text of s.528 is given as a plain summary, not an official translation.
+  - **Language tags (snippet 24):** 3425 now has `lang="hi-IN"`, and the hreflang pair en 3069 / hi 3425 was checked live. English page 3069 now has a visible "हिंदी में पढ़ें" link.
+  - **Checks:** mobile check passed (no horizontal page scroll). The draft is kept in drafts-528-hindi/.

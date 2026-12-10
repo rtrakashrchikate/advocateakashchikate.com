@@ -5,7 +5,7 @@
  */
 add_filter( 'language_attributes', function ( $output ) {
 	if ( ! is_singular() ) return $output;
-	$hindi = [ 2984, 3202, 3325, 3334, 3410 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026); 3410 = MCOCA Hindi (10 Dec 2026)
+	$hindi = [ 2984, 3202, 3325, 3334, 3410, 3425 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026); 3410 = MCOCA Hindi, 3425 = Section 528 BNSS Hindi (10 Dec 2026)
 	if ( ! in_array( (int) get_queried_object_id(), $hindi, true ) ) return $output;
 	return preg_replace( '/lang="[^"]*"/', 'lang="hi-IN"', $output );
 }, 99 );
@@ -19,6 +19,7 @@ add_action( 'wp_head', function () {
 		[ 'en' => 2913, 'hi' => 3202 ], // bank account freeze
 		[ 'en' => 3324, 'hi' => 3325 ], // Section 109 BNS attempt to murder (9 Dec 2026)
 		[ 'en' => 3333, 'hi' => 3334 ], // Section 318 BNS cheating (9 Dec 2026)
+		[ 'en' => 3069, 'hi' => 3425 ], // Section 528 BNSS / 482 CrPC (10 Dec 2026)
 	];
 	$id = (int) get_queried_object_id();
 	foreach ( $pairs as $p ) {
