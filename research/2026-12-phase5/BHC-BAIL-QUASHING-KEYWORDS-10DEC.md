@@ -60,3 +60,25 @@ Read-only research. Nothing on the live site was changed.
 4. **Post 3080 (latest quashing judgments):**
    - Refresh the date and judgments; this matches the 320 a month "latest judgment on quashing of fir" search.
    - Verify every citation on Indian Kanoon.
+
+## Applied 10 Dec (approved: "Do all which will get leads and visits and rank")
+
+Backups are in `advocateakashchikate.com-audit/backups/v24-bhc-keywords/`.
+
+1. **Post 3069 (Section 528 BNSS).** No URL change.
+   - **New H1:** "Section 528 BNSS (Old Section 482 CrPC): Meaning, Scope and Application to Quash an FIR".
+   - **New Rank Math title and description**, now led by "Section 528 BNSS".
+   - **Added a section "Application under Section 528 BNSS: what it contains"**: parties, FIR details, grounds, disclosure, prayer including the chargesheet and cognisance order, interim relief, annexures. It also states that no time limit is prescribed but delay matters.
+   - **Added Hindi and Marathi summaries** (marked with lang attributes and labelled as not official translations), plus two FAQs and a WhatsApp/call box.
+2. **Post 3285 (quash-fir-india).**
+   - **New Rank Math title:** "Quash FIR in High Court: Quashing Petition, Grounds, Fees".
+   - **Added a direct answer** to "What is a quashing petition in the High Court?".
+   - **Removed the duplicate 482-vs-528 comparison table.** Its section now links to post 3069 as the main Section 528 page, to stop the two pages competing.
+   - **Added the Hindi and Marathi names** for a quashing petition.
+3. **Page 2814 (/bombay-high-court-lawyer-pune/).**
+   - **New Rank Math title:** "Bombay High Court Bail and FIR Quashing Lawyer, Pune".
+   - **New H1** focused on Pune, and the opening summary now leads with Pune.
+   - **Added FAQs** on how long High Court bail takes and on applying again after the High Court rejects bail, plus a WhatsApp/call box.
+4. **Post 2919 (Hindi "jamanat kitne din").** Added the FAQ "हाई कोर्ट से जमानत कितने दिन में होती है?" and a link to page 2814.
+
+The W3TC and Cloudflare caches were purged, and the changes were checked on the live site and on mobile (no horizontal scroll).
