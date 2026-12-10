@@ -52,3 +52,19 @@ Approved by the owner: "Do all". Backups are in `advocateakashchikate.com-audit/
 - **Marathi pairing.** Snippet 24 now pairs Marathi post 2930 with practice page 2571 (en-IN/mr-IN/x-default), checked live.
 - **Internal links.** Links were repointed on 11 pages: 3285, 3224, 3222, 3068, 3067, 3066, 3052, 2919, 2930, 2568 and 2565.
 - **GA4 report.** See GA4-LEADS-10DEC.md.
+
+## Done 10 Dec, later (owner: approved both)
+
+- **Criminal defence page (practice page 2568).**
+  - **New opening paragraph** that answers "criminal lawyer in Pune" directly: name, enrolment number, Shivajinagar office, areas of work, the courts covered (Pune, Pimpri-Chinchwad, Bombay High Court) and languages.
+  - **WhatsApp/call box added.** The page had none before.
+  - **New "Recent case notes" section** linking 6 case notes (3216, 3215, 3210, 3209, 2638, 2632), using the same Rule 36 disclaimer framing as the case notes themselves.
+- **Anticipatory bail page (practice page 2565).**
+  - **New section "When anticipatory bail is not available".** Each exclusion was checked:
+    - s.482(4) BNSS (BNS s.65 and s.70(2)), checked on Indian Kanoon doc 73182733;
+    - MCOCA s.21(3), checked earlier on doc 38034089;
+    - SC/ST Act s.18, with the prima facie exception;
+    - UAPA s.43D(4), checked on doc 96524627.
+  - **Comparison table** of anticipatory, regular and interim bail.
+  - **Hindi and Marathi summaries** (lang attributes), with a link to the Hindi page 2984.
+- **Checks.** Both pages were checked live and on mobile (no horizontal page scroll).
