@@ -42,3 +42,15 @@ Uploaded as multipart form data; a raw binary upload was blocked by ModSecurity 
 **Not changed:** the schema `image` for Person and LegalService still points to the old akash-chikate-hero-800w.webp. That value is set outside snippet 13.
 
 **Undo:** restore the snippet 13 code from the backup, then flush the caches.
+
+## Schema photo, 10 Dec 2026 (owner: "Yes")
+
+**Source of the old image:** the AKC Compliance & Leads plugin (`akc-compliance-leads/schema.php`) hard-codes `$hero = .../2026/07/akash-chikate-hero-800w.webp` as the image for the Person, LegalService and Pimple Gurav office nodes. The file was located with a temporary read-only REST helper in snippet 27. The first attempt threw a PHP error on that one REST request only; the site stayed 200 throughout. The helper was then emptied and deactivated.
+
+**Fix:** snippet 34, "AKC schema photo" (code in `wp-plugins/akc-schema-photo/akc-schema-photo.php`). It replaces that URL with `2026/12/akash-chikate-hero-hc-1000w.webp`, but only inside `<script id="akc-schema">`. It runs on both `w3tc_process_content` and an output buffer.
+
+**VERIFIED:** on /, /about/, /contact/ and the 109 page, the schema uses the new photo, contains no old URL, and the JSON-LD is valid.
+
+**Left unchanged on purpose:**
+- the About page photo (option `akc_about_photo`);
+- the homepage og:image and twitter:image (social share preview), which still use the old image through i0.wp.com. These are awaiting the owner's decision.
