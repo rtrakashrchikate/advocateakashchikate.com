@@ -1,0 +1,62 @@
+# Bombay HC bail and quashing keywords – 10 Dec 2026
+
+Read-only research. Nothing on the live site was changed.
+
+## Sources
+
+- AnswerThePublic exports uploaded on 10 Dec. The volumes are ESTIMATED Google India monthly averages and do not show trends. The files covered: quashing of fir, quashing petition, section 528 bnss, high court criminal lawyer, bombay high court bail lawyer (and the "pune" version), fir quashing lawyer bombay high court, and criminal lawyer near me.
+- Search Console via Porter, 10 Nov–9 Dec (VERIFIED).
+- Ubersuggest keyword suggestions, India (ESTIMATED).
+
+## Main findings
+
+1. **Searches naming the Bombay HC with "lawyer" have no measurable volume.** AnswerThePublic shows blank volume for "bombay high court bail lawyer", "bombay high court bail lawyer pune" and "fir quashing lawyer bombay high court". The site still gets Search Console impressions for them: "bombay high court bail lawyer pune" had 35 impressions at position 29.3, and "fir quashing bombay high court pune" had 31 impressions at position 10.5. These are small searches by people who want to hire a lawyer.
+2. **The volume is in the explainer searches.** Each figure is a monthly estimate.
+
+   | Search | Volume |
+   |---|---|
+   | quashing of fir | 2,900 |
+   | section 528 bnss | 1,900 |
+   | quashing petition | 1,300 |
+   | section 528 of bnss | 590 |
+   | bnss section 528 application | 480 |
+   | latest judgment on quashing of fir | 320 |
+   | quashing petition meaning | 320 |
+   | what is quashing petition | 320 |
+   | quashing petition in high court | 260 |
+   | quashing of fir in bnss / under bnss | 210 / 170 |
+   | section 528 bnss in hindi | 210 |
+   | grounds for quashing of fir | 140 |
+   | quashing of fir meaning in hindi | 140 |
+   | documents required for quashing of fir | 110 |
+   | quashing of fir in high court | 110 |
+   | quashing of fir by high court | 110 |
+
+3. **The site already has a page for each of these. A new page would compete with them, so improve the existing pages instead.**
+   - **Post 3069**, /section-482-crpc-section-528-bnss-quashing-fir-bombay-high-court/, is effectively invisible for 528 searches: positions 45–51 in Search Console.
+   - **Post 3080**, /latest-judgments-quashing-of-fir-supreme-court-bombay-high-court/, had 26 impressions for quash searches at position 9.3.
+   - **Post 3285**, /quash-fir-india/, had 38 impressions at position 7.1. It also inherits the redirected /fir-quashing-bombay-high-court-pune/ (post 2586), which had 340 impressions and 4 clicks at position 9.5 in this window.
+   - **Practice page 2567**, /practice-areas/fir-quashing/, had 71 impressions at position 9.2.
+   - **Post 2928**, the Marathi FIR quashing page, had 50 impressions at position 9.9.
+4. **Searches to exclude**
+   - Anything with "best" or "top" (BCI Rule 36).
+   - Searches naming other High Courts: Allahabad, Delhi, Patna and Kolkata.
+   - Directory-type searches: "list", "contact number", "salary".
+   - Bail or order "status" checks.
+   - The US-style "criminal lawyer near me" variants: "defense", "pro bono", "payment plans", "drug".
+5. **"Criminal lawyer near me"** has about 2,900 searches a month, and "criminal case lawyers near me" also about 2,900. These are won mainly through the Google Business Profile and local pages, not blog articles.
+
+## Proposed actions (awaiting approval)
+
+1. **Post 3069 (section 528 BNSS):**
+   - Retitle it to lead with "Section 528 BNSS (old 482 CrPC)".
+   - Add a short direct answer, a "528 BNSS vs 482 CrPC" comparison, what an application under s.528 contains, and a link to the Hindi explainer if one exists.
+   - Verify all legal text against the BNSS bare act first.
+2. **Post 3285 (quash-fir-india):**
+   - Add answer blocks for "what is a quashing petition", "documents required" and "grounds".
+   - Optimise for "quashing petition in high court".
+   - Do not publish prices.
+3. **Strengthen one existing bail page for "high court bail lawyer pune"** (position 18–29). Do not create a new page.
+4. **Post 3080 (latest quashing judgments):**
+   - Refresh the date and judgments; this matches the 320 a month "latest judgment on quashing of fir" search.
+   - Verify every citation on Indian Kanoon.
