@@ -32,3 +32,12 @@ Approved by the owner: "Do all". Backups are in `advocateakashchikate.com-audit/
 - **Google Business Profile post.** It cannot be undone, so it needs approval. The Ryze plan has ended; Porter's google_my_business.post_create is available.
 - **Merges needing 301 redirects.** 2594 (bail after arrest) into 3265, and 2588 (498A post) into practice page 2571.
 - **GA4 reporting.** Needs one Porter account slot.
+
+## Published 10 Dec (owner: "Yes")
+
+- **Hindi MCOCA page: post 3410**, /mcoca-act-hindi-makoka-saza-jamanat/, category Criminal Law.
+  - **Snippet 24 updated.** The repo copy is `wp-plugins/akc-hindi-lang/akc-hindi-lang.php`; the backup is `snippet-24-before-mcoca.json`.
+  - **Language tags:** 3410 now has `lang="hi-IN"`. The hreflang trio was checked live: 2595 = en-IN and x-default, 2934 = mr-IN, 3410 = hi-IN.
+  - **Visible links between the three pages:** English 2595 links to the Hindi and Marathi pages; Marathi 2934 links to the Hindi page.
+- **Google Business Profile post** on the Shivajinagar location (locations/2716754342383561910), localPost 8549064221744243493. It covers Bombay High Court bail, anticipatory bail and Section 528 quashing, uses the High Court share photo, and has a "Learn more" button linking to /bombay-high-court-lawyer-pune/ (utm_campaign=gbp_post). Google returned state PROCESSING.
+- **Second listing found.** The same Google account has a second listing, locations/14876344322776914031, "Advocate Akash Chikate" at Pimple Gurav, primary category "Lawyer". The owner should decide whether it is wanted: duplicate listings can split reviews and ranking.

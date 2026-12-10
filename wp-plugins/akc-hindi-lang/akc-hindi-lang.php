@@ -5,7 +5,7 @@
  */
 add_filter( 'language_attributes', function ( $output ) {
 	if ( ! is_singular() ) return $output;
-	$hindi = [ 2984, 3202, 3325, 3334 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026)
+	$hindi = [ 2984, 3202, 3325, 3334, 3410 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026); 3410 = MCOCA Hindi (10 Dec 2026)
 	if ( ! in_array( (int) get_queried_object_id(), $hindi, true ) ) return $output;
 	return preg_replace( '/lang="[^"]*"/', 'lang="hi-IN"', $output );
 }, 99 );
@@ -51,4 +51,23 @@ add_action( 'wp_head', function () {
 		echo '<link rel="alternate" hreflang="x-default" href="' . esc_url( $en ) . '" />' . "\n";
 		return;
 	}
+}, 5 );
+
+
+/* MCOCA trio (10 Dec 2026): English 2595, Marathi 2934, Hindi 3410.
+   2595 and 2934 already print en-IN, mr-IN and x-default via the older Marathi pairing,
+   so on those two pages only the hi-IN line is added. The Hindi page prints all four. */
+add_action( 'wp_head', function () {
+	if ( ! is_singular() ) return;
+	$en_id = 2595; $mr_id = 2934; $hi_id = 3410;
+	$id = (int) get_queried_object_id();
+	if ( ! in_array( $id, [ $en_id, $mr_id, $hi_id ], true ) ) return;
+	$en = get_permalink( $en_id ); $mr = get_permalink( $mr_id ); $hi = get_permalink( $hi_id );
+	if ( ! $en || ! $mr || ! $hi ) return;
+	if ( $id === $hi_id ) {
+		echo '<link rel="alternate" hreflang="en-IN" href="' . esc_url( $en ) . '" />' . "\n";
+		echo '<link rel="alternate" hreflang="mr-IN" href="' . esc_url( $mr ) . '" />' . "\n";
+		echo '<link rel="alternate" hreflang="x-default" href="' . esc_url( $en ) . '" />' . "\n";
+	}
+	echo '<link rel="alternate" hreflang="hi-IN" href="' . esc_url( $hi ) . '" />' . "\n";
 }, 5 );
