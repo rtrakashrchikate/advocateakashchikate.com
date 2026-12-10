@@ -54,3 +54,20 @@ Uploaded as multipart form data; a raw binary upload was blocked by ModSecurity 
 **Left unchanged on purpose:**
 - the About page photo (option `akc_about_photo`);
 - the homepage og:image and twitter:image (social share preview), which still use the old image through i0.wp.com. These are awaiting the owner's decision.
+
+## Homepage share preview, 10 Dec 2026 (owner: "Yes")
+
+**Why a filter was needed:** the front page (2551) has no featured image or share-image meta, so Rank Math fell back to the old AI portrait (served via i0.wp.com, 800×993 webp, twitter:card "summary").
+
+**New share image:** media 3363, `akash-chikate-advocate-share-1200x630-1.jpg`. It is a 1200×630 landscape crop of the same edited photo, with alt text.
+
+**Snippet 34, extended (front page only):**
+- og:image, og:image:secure_url and twitter:image now point to media 3363;
+- width 1200, height 630, type image/jpeg;
+- twitter:card changed to summary_large_image.
+
+**Backup:** `advocateakashchikate.com-audit/backups/v23-hero-photo/snippet-34-before-share.json`
+
+**VERIFIED** after cache flushes, fetched as an iPhone browser, facebookexternalhit and WhatsApp: the new tags are served and no old URL remains. Other pages are unaffected; /about/ and /contact/ keep their own cover image.
+
+**Note:** WhatsApp and Facebook cache previews. Old shares can keep the old picture for a few days. Facebook's Sharing Debugger ("Scrape Again") refreshes it immediately.
