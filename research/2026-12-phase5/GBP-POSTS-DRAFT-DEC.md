@@ -2,10 +2,11 @@
 
 - **Listing:** locations/2716754342383561910.
 - **Button:** each post uses "Learn more", linking to the page shown, with `?utm_source=google&utm_medium=organic&utm_campaign=gbp_post`.
+- **Approved:** owner, 10 Dec ("Yes to all"). Scheduled reminders publish one post each Wednesday.
 - **Content rules:** educational only. No "best", ratings, results or fees (BCI Rule 36).
 - **Legal checks:** the figures were checked against the BNSS text already verified for the linked pages.
 
-## Post 1: someone in the family has been arrested (suggested: Wed 17 Dec)
+## Post 1: someone in the family has been arrested (scheduled: Wed 16 Dec, 10:17 IST)
 
 **Link:** /practice-areas/police-custody-remand/
 
@@ -20,7 +21,7 @@
 >
 > Adv. Akash R. Chikate, Shivajinagar, Pune. General information, not legal advice.
 
-## Post 2: anticipatory bail before arrest (suggested: Wed 24 Dec)
+## Post 2: anticipatory bail before arrest (scheduled: Wed 23 Dec, 10:17 IST)
 
 **Link:** /practice-areas/anticipatory-bail/
 
@@ -35,7 +36,7 @@
 >
 > Adv. Akash R. Chikate, Shivajinagar, Pune. General information, not legal advice.
 
-## Post 3: is there an FIR against you? (suggested: Wed 31 Dec)
+## Post 3: is there an FIR against you? (scheduled: Wed 30 Dec, 10:17 IST)
 
 **Link:** /how-to-check-fir-registered-against-you-maharashtra/
 
@@ -50,7 +51,7 @@
 >
 > Adv. Akash R. Chikate, Shivajinagar, Pune. General information, not legal advice.
 
-## Post 4, in Hindi: how many days does bail take? (suggested: Wed 7 Jan)
+## Post 4, in Hindi: how many days does bail take? (scheduled: Wed 6 Jan, 10:17 IST)
 
 **Language:** hi. **Link:** /jamanat-kitne-din-me-milti-hai-kharcha-documents-pune/
 
