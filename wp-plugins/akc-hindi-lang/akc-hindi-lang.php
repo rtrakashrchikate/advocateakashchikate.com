@@ -5,7 +5,7 @@
  */
 add_filter( 'language_attributes', function ( $output ) {
 	if ( ! is_singular() ) return $output;
-	$hindi = [ 2984, 3202, 3325, 3334, 3410, 3425 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026); 3410 = MCOCA Hindi, 3425 = Section 528 BNSS Hindi (10 Dec 2026)
+	$hindi = [ 2984, 3202, 3325, 3334, 3410, 3425, 3430, 3434, 3438, 3442, 3446 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026); 3410 = MCOCA Hindi, 3425 = Section 528 BNSS Hindi (10 Dec 2026); 3430/3434/3438/3442/3446 = BNS 351/352/115(2)/316/308 Hindi (10 Dec 2026)
 	if ( ! in_array( (int) get_queried_object_id(), $hindi, true ) ) return $output;
 	return preg_replace( '/lang="[^"]*"/', 'lang="hi-IN"', $output );
 }, 99 );
@@ -20,6 +20,11 @@ add_action( 'wp_head', function () {
 		[ 'en' => 3324, 'hi' => 3325 ], // Section 109 BNS attempt to murder (9 Dec 2026)
 		[ 'en' => 3333, 'hi' => 3334 ], // Section 318 BNS cheating (9 Dec 2026)
 		[ 'en' => 3069, 'hi' => 3425 ], // Section 528 BNSS / 482 CrPC (10 Dec 2026)
+		[ 'en' => 3428, 'hi' => 3430 ], // BNS 351 (10 Dec 2026)
+		[ 'en' => 3432, 'hi' => 3434 ], // BNS 352
+		[ 'en' => 3436, 'hi' => 3438 ], // BNS 115(2)
+		[ 'en' => 3440, 'hi' => 3442 ], // BNS 316
+		[ 'en' => 3444, 'hi' => 3446 ], // BNS 308
 	];
 	$id = (int) get_queried_object_id();
 	foreach ( $pairs as $p ) {

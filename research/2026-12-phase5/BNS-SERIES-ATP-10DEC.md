@@ -24,3 +24,7 @@ Volumes are ESTIMATED Google India monthly averages from AnswerThePublic. They a
 Each page will be checked against the BNS text and the BNSS First Schedule (cognizable, bailable, compoundable, triable by) and the s.359 compounding tables, as was done for 109 and 318.
 
 **Not doing:** Section 138 NI Act (owner: paused).
+
+## Published 10 Dec 2026 (owner: "Yes do all")
+
+English and Hindi pages for 351, 352, 115(2), 316 and 308 are live: posts 3428 to 3446. Full details, sources and checks are in `drafts-bns-series/README.md`. The Marathi versions are not started yet; they await the owner's confirmation.
