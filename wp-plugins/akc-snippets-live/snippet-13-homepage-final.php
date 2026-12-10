@@ -63,7 +63,7 @@ if ( ! function_exists( 'akc_home_final_filter' ) ) {
 
     <figure class="h2-portrait">
       <div class="h2-frame">
-        <img fetchpriority="high" decoding="async" width="847" height="1063" src="https://advocateakashchikate.com/wp-content/uploads/2026/07/akash-chikate-hero-desktop-847w.webp" alt="Advocate Akash R. Chikate, criminal lawyer in Pune">
+        <img fetchpriority="high" decoding="async" width="847" height="1059" src="https://advocateakashchikate.com/wp-content/uploads/2026/12/akash-chikate-hero-hc-847w.webp" srcset="https://advocateakashchikate.com/wp-content/uploads/2026/12/akash-chikate-hero-hc-847w.webp 847w, https://advocateakashchikate.com/wp-content/uploads/2026/12/akash-chikate-hero-hc-1000w.webp 1000w" sizes="(max-width: 900px) 92vw, 456px" alt="Advocate Akash R. Chikate, criminal lawyer in Pune, at the Bombay High Court">
         <figcaption class="h2-tag"><strong>Adv. Akash R. Chikate</strong><span>B.A. LL.B., LL.M.</span></figcaption>
       </div>
 

@@ -20,3 +20,25 @@
 3. Flush caches.
 
 The About section reuses the same file with alt text "in his Pune office". Either keep the current image there, or change that alt text, because the new photo was taken at the High Court, not in the office.
+
+## Live, 10 Dec 2026 (owner: "Yes to both")
+
+**Media:**
+- 3361: akash-chikate-hero-hc-847w.webp
+- 3362: akash-chikate-hero-hc-1000w.webp
+
+Uploaded as multipart form data; a raw binary upload was blocked by ModSecurity (406). Alt text on 3361: "Advocate Akash R. Chikate, criminal lawyer in Pune, at the Bombay High Court".
+
+**Snippet 13:** only the hero `<img>` was changed. It now uses the new src with an 847w/1000w srcset and the new alt text; height 1059 matches the new 4:5 file.
+
+**About section:** unchanged. It still uses the 2026/07 image with the alt text "in his Pune office".
+
+**Backup:** `advocateakashchikate.com-audit/backups/v23-hero-photo/snippet-13-before.json`
+
+**Caches:** W3TC and Cloudflare flushed.
+
+**VERIFIED:** live screenshots `live-desktop.png` and `live-mobile.png`. On desktop the page loads the 847w file; on mobile it loads the 1000w file.
+
+**Not changed:** the schema `image` for Person and LegalService still points to the old akash-chikate-hero-800w.webp. That value is set outside snippet 13.
+
+**Undo:** restore the snippet 13 code from the backup, then flush the caches.
