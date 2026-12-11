@@ -53,3 +53,5 @@ MCOCA, discharge and defamation already have one.
 
 1. Add the call box and the "Facing this in Pune?" lawyer line to the criminal-trial-process and witness pages.
 2. Leave consumer court as it is, because it is outside the criminal-defence focus.
+
+**Owner decision, 11 Dec 2026:** "No". The call boxes will not be added. No change was made to the site.
