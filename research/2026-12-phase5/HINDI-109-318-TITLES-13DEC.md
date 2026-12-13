@@ -34,4 +34,4 @@ On both pages the title, H1 and og:title all show the new wording. Both pages re
 
 ## Review
 
-On 7 Jan 2026, compare clicks and position for the queries above.
+On 7 Jan 2027, compare clicks and position for the queries above.
