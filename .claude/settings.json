@@ -11,12 +11,27 @@
         "source": "github",
         "repo": "AgriciDaniel/claude-ads"
       }
+    },
+    "pm-skills": {
+      "source": {
+        "source": "github",
+        "repo": "phuryn/pm-skills"
+      }
     }
   },
   "enabledPlugins": {
     "claude-seo@agricidaniel-claude-seo": true,
     "seo-cockpit@agricidaniel-claude-seo": true,
-    "claude-ads@ai-marketing-hub-claude-ads": true
+    "claude-ads@ai-marketing-hub-claude-ads": true,
+    "pm-product-discovery@pm-skills": true,
+    "pm-product-strategy@pm-skills": true,
+    "pm-execution@pm-skills": true,
+    "pm-market-research@pm-skills": true,
+    "pm-data-analytics@pm-skills": true,
+    "pm-go-to-market@pm-skills": true,
+    "pm-marketing-growth@pm-skills": true,
+    "pm-toolkit@pm-skills": true,
+    "pm-ai-shipping@pm-skills": true
   },
   "pluginConfigs": {
     "seo-cockpit@agricidaniel-claude-seo": {
