@@ -10,6 +10,8 @@
 
 **Link:** /practice-areas/police-custody-remand/
 
+**Published 16 Dec 2026, 10:18 IST:** localPost 5376445102657856127 (state PROCESSING at creation). Link checked first: 200. Photo: akash-chikate-cover-supreme-court.jpg.
+
 > Someone in the family has been arrested? What happens in the first 24 hours:
 >
 > • The police must inform a relative or friend about the arrest (Section 48 BNSS).
