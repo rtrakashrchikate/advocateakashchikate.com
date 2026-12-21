@@ -5,7 +5,7 @@
  */
 add_filter( 'language_attributes', function ( $output ) {
 	if ( ! is_singular() ) return $output;
-	$hindi = [ 2984, 3202, 3325, 3334, 3410, 3425, 3430, 3434, 3438, 3442, 3446 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026); 3410 = MCOCA Hindi, 3425 = Section 528 BNSS Hindi (10 Dec 2026); 3430/3434/3438/3442/3446 = BNS 351/352/115(2)/316/308 Hindi (10 Dec 2026)
+	$hindi = [ 2984, 3202, 3325, 3334, 3410, 3425, 3430, 3434, 3438, 3442, 3446, 3487, 3489 ]; // 3325 = 109 BNS Hindi, 3334 = 318 BNS Hindi (added 9 Dec 2026); 3410 = MCOCA Hindi, 3425 = Section 528 BNSS Hindi (10 Dec 2026); 3430/3434/3438/3442/3446 = BNS 351/352/115(2)/316/308 Hindi (10 Dec 2026); 3487 = FIR check Hindi, 3489 = police custody Hindi (21 Dec 2026)
 	if ( ! in_array( (int) get_queried_object_id(), $hindi, true ) ) return $output;
 	return preg_replace( '/lang="[^"]*"/', 'lang="hi-IN"', $output );
 }, 99 );
@@ -25,6 +25,8 @@ add_action( 'wp_head', function () {
 		[ 'en' => 3436, 'hi' => 3438 ], // BNS 115(2)
 		[ 'en' => 3440, 'hi' => 3442 ], // BNS 316
 		[ 'en' => 3444, 'hi' => 3446 ], // BNS 308
+		[ 'en' => 2916, 'hi' => 3487 ], // how to check FIR (21 Dec 2026)
+		[ 'en' => 2904, 'hi' => 3489 ], // police custody / PCR MCR (21 Dec 2026)
 	];
 	$id = (int) get_queried_object_id();
 	foreach ( $pairs as $p ) {
