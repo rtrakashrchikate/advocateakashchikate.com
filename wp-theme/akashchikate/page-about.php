@@ -53,7 +53,7 @@ get_header();
         <h2 class="section-title">Akash R. <span>Chikate</span><br>Criminal Defence Attorney</h2>
 
         <p style="font-size:1.05rem; color:var(--gray-600); line-height:1.8; margin-bottom:1.25rem;">
-          I am Advocate Akash R. Chikate, a criminal defence attorney enrolled at the Bombay High Court and practicing before the District &amp; Sessions Court, Family Court, and Consumer Court in Pune. Over the course of 8+ years, I have represented individuals, families, and businesses in matters ranging from bail applications and FIR quashing to cybercrime defence, divorce proceedings, and corporate legal disputes.
+          I am Advocate Akash R. Chikate, a criminal defence attorney enrolled with the Bar Council of Maharashtra &amp; Goa (MAH/4681/2020) and practicing before the District &amp; Sessions Court, Family Court, and Consumer Court in Pune. Over the course of 8+ years, I have represented individuals, families, and businesses in matters ranging from bail applications and FIR quashing to cybercrime defence, divorce proceedings, and corporate legal disputes.
         </p>
         <p style="font-size:1.05rem; color:var(--gray-600); line-height:1.8; margin-bottom:2rem;">
           My approach to law is rooted in three principles: <strong style="color:var(--navy);">Honesty</strong> — I give you the real picture of your case from day one. <strong style="color:var(--navy);">Clarity</strong> — I explain the law in plain language so you always know where you stand. <strong style="color:var(--navy);">Commitment</strong> — I fight for your rights with everything I have, in court and beyond.
@@ -171,7 +171,7 @@ get_header();
           <i class="fa-solid fa-heart" style="color:var(--gold); font-size:1.3rem;"></i>
         </div>
         <h3 style="font-size:1.3rem; color:var(--navy); margin-bottom:0.75rem;">My Commitment</h3>
-        <p>Every client receives my direct attention, honest counsel, and complete confidentiality. I am accessible when you need me — not just during court hours.</p>
+        <p>Every client receives my direct attention, honest counsel, and complete confidentiality. I am available during office hours, Monday to Saturday, 10 AM – 7 PM.</p>
       </div>
     </div>
   </div>

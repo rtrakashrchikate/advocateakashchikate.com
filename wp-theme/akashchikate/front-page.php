@@ -551,7 +551,7 @@ get_header();
       <div class="cta-content reveal-left">
         <div class="section-label" style="color:var(--gold);">Free Consultation</div>
         <h2>Don't Face the <em>Legal System</em> Alone.</h2>
-        <p>Every legal matter has a solution. Get a free, confidential consultation and understand your options — with no pressure and no obligations.</p>
+        <p>Understand your options before you decide the next step. Get a free, confidential consultation and understand your options — with no pressure and no obligations.</p>
 
         <div class="cta-features">
           <div class="cta-feature"><i class="fa-solid fa-check-circle"></i> 100% Confidential Consultation</div>
