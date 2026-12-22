@@ -93,3 +93,18 @@ The page says plainly that how these guidelines apply in Maharashtra has to be c
 **For the owner to check:** the Family Welfare Committee paragraph, and whether to mention any Bombay High Court practice on it.
 
 **When publishing:** add the 3547/3548 en/hi pair to snippet 24 (hreflang) and add 3548 to the `$hindi` list.
+
+### Section 85 BNS published (22 Dec 2026, owner: "Good to go")
+
+- **Live, both 200 and indexable:**
+  - 3547 /section-85-bns-cruelty-ipc-498a/
+  - 3548 /bns-dhara-85-kroorta-498a-saza-jamanat-hindi/
+- The internal draft comment was removed. No "Reviewed by" line was added.
+- **hreflang:** the en/hi pair 3547/3548 was added to snippet 24 and to the repo file `wp-plugins/akc-hindi-lang/akc-hindi-lang.php`; 3548 was added to `$hindi`. Live check: hreflang en-IN, hi-IN and x-default are correct, and the Hindi page renders `lang="hi-IN"`. Backup: `snippet24-before-s85.json`.
+- **Links in:**
+  - 498A practice page (2571)
+  - 498A FIR for husbands (2815)
+  - Bharosa Cell (2922)
+  - the converter-table row 498A → 85 (2924)
+
+  Backup: `s85-links-before.json`.
