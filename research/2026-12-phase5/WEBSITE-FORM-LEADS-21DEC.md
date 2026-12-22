@@ -55,3 +55,17 @@ Open WP Admin → Flamingo → Inbound Messages and call back the genuine Decemb
 2. Fix the sending, choosing one:
    - **(a)** In WP Mail SMTP, switch the mailer to "Other SMTP" (mail.advocateakashchikate.com, 587, TLS) and enter the mailbox password in WordPress yourself; or
    - **(b)** turn on DKIM in the hosting cPanel (Email Deliverability).
+
+## Correction (22 Dec 2026)
+
+Items 1–3 above did **not** save on 21 Dec. The Contact Form 7 REST endpoint returned the new settings but did not write them to the database (form 2561 still showed "last modified 4 Oct 2026"). Found during the 22 Dec full pass.
+
+Fixed on 22 Dec by saving through CF7's own `WPCF7_ContactForm::save()` in a one-time admin-only route (removed afterwards). Checked directly in the database:
+
+- recipient is the owner's Gmail, with `Cc: contact@advocateakashchikate.com` and `Reply-To: [akc_email]`;
+- Mail (2) auto-reply is on, to `[akc_email]`;
+- Akismet tags are on the name and email fields.
+
+The same save also made the message box optional and added the privacy warning (see `FULL-PASS-REPORT-22DEC.md`).
+
+Test: one enquiry marked "TEST website form check 22 Dec" returned `mail_sent`. It reached the Gmail **inbox** (not spam), with Cc to contact@.
