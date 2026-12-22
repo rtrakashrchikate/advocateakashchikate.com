@@ -186,3 +186,30 @@ The draft has **no "Reviewed by" line**. It carries an HTML comment marking it a
 - ✅ No horizontal scroll at any of the 7 widths.
 - ✅ Caches purged (W3TC and Cloudflare) after each change.
 - ✅ No content deleted, no URLs changed, no redirects added.
+
+## 11. Follow-up after the owner said "Yes do all" (22 Dec, later)
+
+| # | Item | Before | After | Evidence | Status |
+|---|---|---|---|---|---|
+| 23 | Automatic backups | None scheduled | UpdraftPlus: full site weekly (keep 2), database daily (keep 7). First run 23 Dec 01:55 IST. Destination set to Google Drive | Options read back after save; next runs scheduled | ✅ schedule / 🔴 Drive needs owner sign-in |
+| 24 | Wrong call number | 9 pages dialled the WhatsApp number (86984 00302) from the 📞/Phone link: 2827, 2826, 2824, 2818, 2817, 2819, 2816, 2815, 2821. Post 2815's "WhatsApp:" link also dialled instead of opening WhatsApp | All now `tel:+918411982241`. The 2815 WhatsApp link now goes to wa.me | Live check: wrong tel = 0 on all 9. A full scan of published content finds no other wrong tel links | ✅ |
+| 25 | Accessible names (WCAG 2.5.3) | "OK" button, WhatsApp pill and sticky "Consult" had labels that did not contain the visible text | The label now contains the visible text (snippet 42) | Lighthouse home: desktop a11y 95 → 99; mobile 99; only theme heading-order remains | ✅ |
+| 26 | Draft: CCTV footage, s.94 BNSS (topic #9) | No page | **Post 3525, draft.** Sources: s.94 BNSS bare text; *Paramvir Singh Saini* (SC 2020, paras 17–20); *Debendra Nath Padhi* (2005); *Nitya Dharmananda* (SC 2017, para 9); *Nisar Ahmed* (Bom HC 2024, para 8); Bom HC order of 21 Nov 2026. All quotations checked with verify_quotes | `https://advocateakashchikate.com/?p=3525` | ✅ draft, awaiting owner review |
+| 27 | BNS vs BNSS vs BSA (topic #25) | Not explained on the converter page | Short table "what each law covers" added to /crpc-to-bnss-ipc-to-bns-section-table/ (post 2924). Facts only; no new legal argument | Live; no horizontal scroll at 375 px | ✅ |
+
+**Google Drive sign-in (owner, one time):**
+1. Log in to WordPress.
+2. Go to Settings → UpdraftPlus Backups → Settings tab.
+3. Find "Google Drive" and click the sign-in link.
+4. Allow access, then click "Complete setup".
+
+Until this is done, backups still run and stay on the server.
+
+**Still not done:**
+- Topics #7 and #19 (e-chargesheet and chargesheet status): fold into existing pages later.
+- "Criminal revision" page gap.
+- Theme heading order.
+- Email DKIM/SMTP: needs the owner.
+- The identity, "First Class Distinction" and Ads questions: need the owner's answers.
+
+Backups for this round: `five-posts-call-number-before.json`, `four-more-call-number-before.json` and `post2924-before-bns-bnss-bsa.json`, all in `backups/full-pass-22dec/`.

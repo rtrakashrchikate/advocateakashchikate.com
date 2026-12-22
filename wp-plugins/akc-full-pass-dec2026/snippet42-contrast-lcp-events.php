@@ -44,6 +44,16 @@ add_action( 'wp_footer', function () {
     if(started)return;var f=e.target.closest&&e.target.closest('form.wpcf7-form,.akc-lm-form');if(!f)return;
     started=true;send('form_start',{form_type:f.classList.contains('wpcf7-form')?'contact':'lead_magnet'});
   },true);
+  /* Accessible names must contain the visible text (WCAG 2.5.3). */
+  function fixNames(){
+    document.querySelectorAll('#akc-bci-ok, a.akc-wa-float, .akc-sticky-bar a').forEach(function(el){
+      var t=(el.textContent||'').replace(/\s+/g,' ').trim(), l=el.getAttribute('aria-label');
+      if(!t||!l||new RegExp('(^|\\W)'+t.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(\\W|$)').test(l.toLowerCase()))return;
+      el.setAttribute('aria-label', el.id==='akc-bci-ok' ? t+', close disclaimer notice' : t);
+    });
+  }
+  if(document.readyState!=='loading')fixNames();else document.addEventListener('DOMContentLoaded',fixNames);
+  setTimeout(fixNames,1500);
 })();
 </script>
 	<?php
