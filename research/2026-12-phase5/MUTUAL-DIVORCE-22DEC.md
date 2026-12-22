@@ -81,3 +81,19 @@ Backups: `advocateakashchikate.com-audit/backups/full-pass-22dec/divorce-pages-b
 What is clearly allowed is replying politely to the reviews you already have, and keeping the profile complete. I have not asked anyone for reviews.
 
 **Also noted, not changed (you declined GBP wording edits earlier):** the GBP description still says "best lawyer in Pune" and "seasoned".
+
+## Same session: lead boxes on high-traffic pages without one
+
+These pages had no call/WhatsApp box inside the article; only the header, footer and sticky bar had contact links. Each now has a page-specific box after its first section:
+
+| Page | ESTIMATED searches/month (GSC impressions) | Box wording |
+|---|---|---|
+| /file-fir-online-maharashtra-pune-mumbai/ (3081) | about 10,000 | "Police not registering your complaint?" Remedies: SP, Magistrate, private complaint |
+| /eow-economic-offence-wing-pune-summons/ (2598) | about 4,000 | "Received an EOW notice in Pune?" |
+| /consumer-court-pune-how-to-file-complaint/ (2599) | about 2,150 | "Filing a consumer complaint in Pune?" |
+| /interim-bail-meaning-pune/ (3068) | about 2,000 | "Need interim bail for a family member?" |
+| /mr-drug-offences-ndps-act-pune-penalties/ (2933) | about 800 | Marathi: "NDPS प्रकरणात अटक झाली आहे?" |
+
+Backup: `cta-boxes-before-22dec.json`.
+
+Hindi and Marathi mutual divorce pages: search demand is low (about 50 a month for "mutual divorce kaise hota hai"), so no new page for now.
