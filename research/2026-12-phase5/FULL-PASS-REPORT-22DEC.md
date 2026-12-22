@@ -235,4 +235,4 @@ Backups for this round: `five-posts-call-number-before.json`, `four-more-call-nu
      - they bring no traffic;
      - they duplicate the practice pages.
    - **Keep the Ads conversion tag**, so tracking works again if ads restart.
-   - **Status: 🔴 awaiting approval.** The change was prepared, but this session's safety check held it for the owner's go-ahead. Nothing on these pages has been changed yet.
+   - **Status: ✅ done 22 Dec, after the owner approved the exact change.** Pages 2738–2742 are now drafts. Snippet 33 sends each old URL to its practice page with a 301, and all 5 were checked live. The redirect targets return 200. Backup: `snippet33-before-ads-redirects.json`. To undo, remove the 5 lines from snippet 33 and publish the pages again.
