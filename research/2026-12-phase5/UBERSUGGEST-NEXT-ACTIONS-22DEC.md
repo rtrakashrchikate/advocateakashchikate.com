@@ -52,3 +52,44 @@ Relevant gaps:
    Publishing was held for the owner's approval, so it is a draft. Local copy: `drafts-full-pass/pune-district-court-shivajinagar.html`.
 2. **"section 85 bns"** (the new 498A). The 498A practice page covers it. A standalone Section 85 BNS explainer (English and Hindi, like the BNS series) is the next candidate, as a draft.
 3. **"csr full form in police", "complaint about police", "case withdrawal letter from police station":** possible small FAQ additions. Not done.
+
+## Follow-up (same day, after the owner's instruction "publish the court guide and do section 85 BNS")
+
+### Court guide published
+- Post 3544 is live at /pune-district-court-shivajinagar-case-status/ (200, index, canonical correct, FAQ schema).
+- Linked from the Pimpri-Chinchwad location page (2613), the Shivajinagar location page (2612) and FIR status (3082).
+- Backup: `court-guide-links-before.json`.
+
+### Section 85 BNS: two drafts for owner review (not published, no "Reviewed by" line)
+
+| Language | Post | Slug |
+|---|---|---|
+| English | 3547 | /section-85-bns-cruelty-ipc-498a/ |
+| Hindi | 3548 | /bns-dhara-85-kroorta-498a-saza-jamanat-hindi/ |
+
+Local copies are in `drafts-full-pass/`.
+
+**Statute:** BNS ss.85, 86 and 80 (Indian Kanoon text).
+
+**BNSS First Schedule entry for s.85** (doc 91117739):
+- 3 years and fine;
+- cognizable only on information from the aggrieved woman, a relative by blood, marriage or adoption, or a notified public servant;
+- non-bailable;
+- triable by a Magistrate of the first class;
+- not in either s.359 compounding table.
+
+**Judgments.** Each was read from the Indian Kanoon full text, and every quotation was checked against it. (CaseBench's daily limit was used up, so verify_quotes was not available.)
+
+| Case | Paras relied on | What it supports |
+|---|---|---|
+| *Achin Gupta v. State of Haryana*, 3 May 2024 (doc 172613397) | 39, 40 | "verbatim reproduction"; request to the Legislature |
+| *Arnesh Kumar v. State of Bihar*, 2014 (doc 2982624) | directions | no automatic arrest; extends to offences up to 7 years |
+| *Dara Lakshmi Narayana v. State of Telangana*, 10 Dec 2024 (doc 93461652) | 18, 21, 33 | vague and omnibus allegations; retaliatory FIR; quashed |
+| *Mukesh Bansal v. State of U.P.*, Allahabad HC, 13 Jun 2022 (doc 120691251) | 35 | 2-month cooling period; Family Welfare Committee |
+| *Shivangi Bansal v. Sahib Bansal*, SC, 22 Jul 2025 (doc 41565735) | 26 | the guidelines "shall remain in effect and be implemented by the appropriate authorities" |
+
+The page says plainly that how these guidelines apply in Maharashtra has to be checked case by case.
+
+**For the owner to check:** the Family Welfare Committee paragraph, and whether to mention any Bombay High Court practice on it.
+
+**When publishing:** add the 3547/3548 en/hi pair to snippet 24 (hreflang) and add 3548 to the `$hindi` list.
