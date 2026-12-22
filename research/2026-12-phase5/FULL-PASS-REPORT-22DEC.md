@@ -213,3 +213,26 @@ Until this is done, backups still run and stay on the server.
 - The identity, "First Class Distinction" and Ads questions: need the owner's answers.
 
 Backups for this round: `five-posts-call-number-before.json`, `four-more-call-number-before.json` and `post2924-before-bns-bnss-bsa.json`, all in `backups/full-pass-22dec/`.
+
+## 12. Owner answers (22 Dec)
+
+1. **"Advocate Akash Chikate & Associates"** is the registered name on government documents (Shop Act). It is **kept as is** (⚪).
+   - The site title, emails and schema already use it.
+   - The schema adds the middle initial ("Akash R. Chikate & Associates"). This is set in the theme and in the akc-compliance-leads plugin files, so it was left alone.
+   - The Google Business Profile name ("Advocate Akash Chikate") was not changed, because a name change can trigger re-verification.
+2. **"First Class Distinction" (LL.M.)** is confirmed correct. Kept (⚪).
+3. **Google Ads landing pages:** the owner asked for my recommendation.
+   - **Evidence:** GA4 for 22 Nov – 21 Dec shows 0 Paid Search sessions (Organic 3,516, Direct 536). No Google Ads account is connected to Porter.
+   - **The 5 pages:** 2738–2742 (`*-lawyer-pune-ads`), last edited 29 Mar 2026. They are noindex, not in the sitemap, and no page links to them.
+   - **Recommendation:** retire them. Set them to draft, and 301 each one to its practice page:
+     - criminal → /practice-areas/criminal-defence/
+     - bail → /practice-areas/bail-application/
+     - anticipatory → /practice-areas/anticipatory-bail/
+     - NDPS → /practice-areas/ndps-drug-offence-defence/
+     - divorce → /practice-areas/family-law-divorce/
+   - **Why:**
+     - they exist only for paid advertising, which is the clearest Rule 36 risk on the site;
+     - they bring no traffic;
+     - they duplicate the practice pages.
+   - **Keep the Ads conversion tag**, so tracking works again if ads restart.
+   - **Status: 🔴 awaiting approval.** The change was prepared, but this session's safety check held it for the owner's go-ahead. Nothing on these pages has been changed yet.
