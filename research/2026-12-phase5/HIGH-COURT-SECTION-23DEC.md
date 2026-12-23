@@ -22,3 +22,21 @@ Points for the owner to check:
 
 ## On approval
 Publish the six; remove the draft comment; add six rows to the 2814 list and six links to the "Bombay High Court" group in snippet 44; flush; submit to IndexNow.
+
+## SEO pass on the six drafts (skills: seo-content-optimizer, ai-seo)
+Google Ads volume, India, per month (DataForSEO through Porter, 23 Dec 2026):
+
+| Term | Searches | Page |
+|---|---|---|
+| tadipar meaning | 8,100 | 3560 |
+| externment meaning / externment order | 1,900 / 320 | 3560 |
+| section 438 bnss / criminal revision under bnss / criminal revision | 720 / 590 / 590 | 3559 |
+| parole and furlough / difference between parole and furlough | 720 / 390 | 3561 |
+| types of writs / criminal writ petition | 4,400 / 210 | 3556 |
+| writ of mandamus | 9,900 | 3557 |
+| habeas corpus petition | 1,900 | 3558 |
+| bombay high court advocate / lawyer | 320 / 110 | 2814 |
+
+- SERP (mobile, India) for "tadipar meaning": Reddit, Quora, Facebook, Instagram, YouTube; no law firm in the top 10.
+- Most of these searches are informational. Lawyer-intent volume is small.
+- Changes: titles, descriptions, H1s and headings matched to queries and People Also Ask; definition and comparison tables; State of Gujarat v. Narayan (SC, 20 Oct 2021) read and added to 3561.

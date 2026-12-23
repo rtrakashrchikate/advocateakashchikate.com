@@ -18,7 +18,7 @@ for s,P in PAGES.items():
         hit=[i for i in T if nq in T[i]]; 
         print(s[:12],'QUOTE',hit or '*** NOT FOUND',q[:70]); bad+=not hit
     assert not re.search(r'\b(best|expert|specialist|guarantee)\b',vis),s
-    c='<!-- akc-draft: pending review by Adv. Akash R. Chikate; not reviewed yet (23 Dec 2026) -->\n<!-- wp:html -->\n'+P['parts'][0]+'\n'+cta_en(*P['cta'])+'\n'+'\n\n'.join(P['parts'][1:])+'\n<p>For the full list of matters, see <a href="/bombay-high-court-lawyer-pune/">Bombay High Court matters handled from Pune</a>.</p>\n'+cta_en(*P['cta'])+'\n<p><em>This page explains the law in general terms and is not legal advice. Every case depends on its own facts.</em></p>\n<!-- /wp:html -->'
+    c='<!-- akc-draft: pending review by Adv. Akash R. Chikate; not reviewed yet (23 Dec 2026) -->\n<!-- wp:html -->\n'+P['parts'][0]+'\n'+cta_en(*P['cta'])+'\n'+'\n\n'.join(P['parts'][1:])+'\n<p>For the full list of matters, see <a href="/bombay-high-court-lawyer-pune/">Bombay High Court matters handled from Pune</a>.</p>\n'+cta_en(*P['cta'])+'\n<p><em>Judgments and sections on this page were checked against published texts on 23 December 2026.</em></p>\n<p><em>This page explains the law in general terms and is not legal advice. Every case depends on its own facts.</em></p>\n<!-- /wp:html -->'
     out[s]=c; print(s,len(vis.split()),'words | seo',len(P['seo']),'desc',len(P['desc']))
 if '--save' in sys.argv and not bad:
     ids={}
