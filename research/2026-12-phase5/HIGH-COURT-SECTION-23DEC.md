@@ -2,7 +2,7 @@
 
 ## Live
 - Snippet 44: grouped mobile menu, High Court link in the desktop bar (Home item hidden; the logo links home). Undo: deactivate snippet 44 and flush.
-- Page 2814 `/bombay-high-court-lawyer-pune/`: "find your page" table linking 10 existing pages, plus a link in the detention paragraph. Backup: `advocateakashchikate.com-audit/backups/hc-menu-23dec/2814.html`.
+- Page 2814 `/bombay-high-court-lawyer-pune/`: "find your page" list linking 10 existing pages, plus a link in the detention paragraph. Backup: `advocateakashchikate.com-audit/backups/hc-menu-23dec/2814.html`.
 
 ## Drafts for the owner's legal review (children of 2814, not published)
 | ID | Slug | Main authorities read |
@@ -21,4 +21,4 @@ Points for the owner to check:
 - 3559: the 90-day limit (Art. 131, Limitation Act) was confirmed from search extracts of High Court decisions, not from the bare Act.
 
 ## On approval
-Publish the six; remove the draft comment; add six rows to the 2814 table and six links to the "Bombay High Court" group in snippet 44; flush; submit to IndexNow.
+Publish the six; remove the draft comment; add six rows to the 2814 list and six links to the "Bombay High Court" group in snippet 44; flush; submit to IndexNow.
