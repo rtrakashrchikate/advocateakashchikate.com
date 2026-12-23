@@ -40,3 +40,10 @@ Google Ads volume, India, per month (DataForSEO through Porter, 23 Dec 2026):
 - SERP (mobile, India) for "tadipar meaning": Reddit, Quora, Facebook, Instagram, YouTube; no law firm in the top 10.
 - Most of these searches are informational. Lawyer-intent volume is small.
 - Changes: titles, descriptions, H1s and headings matched to queries and People Also Ask; definition and comparison tables; State of Gujarat v. Narayan (SC, 20 Oct 2021) read and added to 3561.
+
+## Published 23 Dec 2026 (owner: "Publish all six")
+- 3556-3561 live under /bombay-high-court-lawyer-pune/: 200, one H1, index/follow, own canonical, no sideways scroll at 390px.
+- 2814 list now has 16 entries; the menu group "Bombay High Court" has all six.
+- Inbound links added from 3051, 3070, 2600, 3068, 3069, 2712 (backups in hc-menu-23dec).
+- 7 URLs submitted through Rank Math IndexNow (success). Sitemap was cached without them; cache cleared, all six now listed.
+- Still open: the 2024 Parole Rules have not been read in full.
