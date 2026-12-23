@@ -64,3 +64,9 @@ Google Ads volume, India, per month (DataForSEO through Porter, 23 Dec 2026):
 - Volume (India, month): section 37 ndps act 720; ndps bail 110; ndps commercial quantity bail 90; mcoca act 8,100; mcoca act bail 30.
 - TO WATCH: Tasleem Ahmed reference in the Supreme Court (long custody against strict bail laws).
 - TO DO: other pages that mention the 24-hour rule could carry the Sujit Das point.
+
+## POCSO bail in the High Court, 23 Dec 2026 (owner request)
+- 2602 `/pocso-act-cases-pune-accused-families/#high-court`. Bombay BA 4380/2025, 2110/2026 (granted); BA 1785/2026, 4597/2025, 391/2026 (refused); ABA 3233/2025 (granted), 3011/2026 (not entertained); Arjun Malge PIL 5/2021; BNSS 482(4), 483(2); POCSO s. 29.
+- Child cases are cited by number and date only: no names, no links, no identifying facts. Keep this rule for any later POCSO content.
+- Links from 2570, 3084, 2814 and the menu.
+- Volume (India, month): pocso act 201,000; is pocso bailable 210; pocso bail 110; pocso act bail 110; bail in pocso act 50.

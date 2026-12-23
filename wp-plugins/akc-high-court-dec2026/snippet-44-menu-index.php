@@ -20,6 +20,7 @@ if ( ! function_exists( 'akc_menu_index_html' ) ) {
 				'/practice-areas/sc-st-atrocities-act-defence/#high-court-appeal' => 'SC/ST Act: appeal for ABA',
 				'/ndps-act-bail-pune/#high-court' => 'NDPS bail',
 				'/mcoca-charges-bail-defence-maharashtra/#high-court' => 'MCOCA bail',
+				'/pocso-act-cases-pune-accused-families/#high-court' => 'POCSO bail',
 				'/bail-rejected-sessions-court-pune-what-next/' => 'Bail refused by Sessions Court',
 				'/cancellation-of-bail-section-483-bnss/' => 'Cancellation of bail',
 				'h:2' => 'Quashing and revision',
