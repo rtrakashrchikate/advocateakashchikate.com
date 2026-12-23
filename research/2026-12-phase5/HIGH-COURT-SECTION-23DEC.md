@@ -55,3 +55,12 @@ Google Ads volume, India, per month (DataForSEO through Porter, 23 Dec 2026):
 - Menu group and the 2814 list are now in four parts: bail, quashing and revision, after conviction, writs. "Bail in economic offences" moved to the Bail group in the menu.
 - Backups: `backups/hc-sections-23dec/`.
 - TO WATCH: Mohammed Rasal judgment. Update #high-court-direct when it is delivered.
+
+## NDPS and MCOCA bail in the High Court, 23 Dec 2026 (owner request)
+- 2590 `/ndps-act-bail-pune/#high-court`: Balraj Singh (SC, 2 Jun 2026), Vigin K. Varghese (SC, 13 Nov 2025), Sujit Das (SC, 5 Nov 2026); Bombay BA 4168/2026, 2926/2025, 2250/2026 (granted); 4274/2026, 1536/2026 (refused).
+- 2595 `/mcoca-charges-bail-defence-maharashtra/#high-court`: MCOCA ss. 12, 21; Taktode (SC, 18 Dec 2024), Jayshree Kanabar (SC, 2 Jan 2025); Bombay BA 4081/2026 and IA 3887/2026 (granted); BA 1831/2026 (refused).
+- 3558 habeas corpus: 24 hours run from actual curtailment of liberty (Sujit Das).
+- Links added from 2569, 2574, 2814 and the menu.
+- Volume (India, month): section 37 ndps act 720; ndps bail 110; ndps commercial quantity bail 90; mcoca act 8,100; mcoca act bail 30.
+- TO WATCH: Tasleem Ahmed reference in the Supreme Court (long custody against strict bail laws).
+- TO DO: other pages that mention the 24-hour rule could carry the Sujit Das point.
