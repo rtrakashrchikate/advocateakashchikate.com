@@ -115,6 +115,8 @@ add_action( 'wp_head', function () { ?>
 .akc-mx a:focus-visible,.akc-mx summary:focus-visible,.akc-mx button:focus-visible{outline:2px solid #E3C565;outline-offset:3px}
 .akc-mx-h{margin:16px 0 2px;font-family:'Inter',system-ui,sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.04em;color:#E3C565}
 [id^="high-court"]{scroll-margin-top:104px}
+/* Two-column tables fit a phone without sideways scrolling. */
+@media(max-width:640px){table:not(:has(tr>:nth-child(3))){min-width:0!important;width:100%!important;table-layout:auto}table:not(:has(tr>:nth-child(3))) :is(td,th){white-space:normal!important;overflow-wrap:break-word;padding-left:10px;padding-right:10px}}
 /* The logo already links home; this makes room for High Court. */
 .nav-links>li:first-child{display:none}
 html.akc-mx-lock,html.akc-mx-lock body{overflow:hidden}
