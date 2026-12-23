@@ -27,6 +27,8 @@
 
 **Link:** /practice-areas/anticipatory-bail/
 
+**Published 23 Dec 2026, 10:18 IST:** localPost 9156594987747724135 (state PROCESSING at creation). Link checked first: 200.
+
 > Afraid of arrest after an FIR or a police notice? Anticipatory bail is protection sought before arrest.
 >
 > • It is applied for under Section 482 BNSS (old Section 438 CrPC) in the Sessions Court or the High Court.
