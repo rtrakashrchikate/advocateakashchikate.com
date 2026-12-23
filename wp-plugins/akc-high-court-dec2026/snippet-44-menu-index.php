@@ -11,19 +11,27 @@ if ( ! function_exists( 'akc_menu_index_html' ) ) {
 				'/practice-areas/anticipatory-bail/'            => 'Anticipatory bail',
 				'/practice-areas/default-bail-undertrial-release/' => 'Default bail',
 				'/bail-rejected-sessions-court-pune-what-next/' => 'Bail refused: what next',
+				'/economic-offences-bail-bombay-high-court/'    => 'Bail in economic offences',
 			),
 			'Bombay High Court' => array(
-				'/bombay-high-court-lawyer-pune/'                          => 'High Court matters: overview',
-				'/practice-areas/fir-quashing/'                            => 'FIR quashing',
-				'/practice-areas/criminal-appeals-suspension-of-sentence/' => 'Appeals and suspension of sentence',
-				'/economic-offences-bail-bombay-high-court/'               => 'Bail in economic offences',
-				'/mpda-detention-pune-habeas-corpus/'                      => 'MPDA detention',
-				'/bombay-high-court-lawyer-pune/criminal-writ-petition/' => 'Criminal writ petition',
-				'/bombay-high-court-lawyer-pune/writ-of-mandamus-police-directions/' => 'Mandamus: directions to police',
-				'/bombay-high-court-lawyer-pune/habeas-corpus-petition/' => 'Habeas corpus',
+				'/bombay-high-court-lawyer-pune/' => 'All High Court matters',
+				'h:1' => 'Bail',
+				'/practice-areas/anticipatory-bail/#high-court' => 'Anticipatory bail (ABA)',
+				'/practice-areas/sc-st-atrocities-act-defence/#high-court-appeal' => 'SC/ST Act: appeal for ABA',
+				'/bail-rejected-sessions-court-pune-what-next/' => 'Bail refused by Sessions Court',
+				'/cancellation-of-bail-section-483-bnss/' => 'Cancellation of bail',
+				'h:2' => 'Quashing and revision',
+				'/practice-areas/fir-quashing/' => 'FIR quashing',
 				'/bombay-high-court-lawyer-pune/criminal-revision/' => 'Criminal revision',
-				'/bombay-high-court-lawyer-pune/externment-tadipar-order-challenge/' => 'Externment (tadipar)',
+				'h:3' => 'After conviction',
+				'/practice-areas/criminal-appeals-suspension-of-sentence/' => 'Appeal and suspension of sentence',
 				'/bombay-high-court-lawyer-pune/parole-furlough-rejected/' => 'Parole and furlough',
+				'h:4' => 'Writ petitions',
+				'/bombay-high-court-lawyer-pune/criminal-writ-petition/' => 'Criminal writ: the five writs',
+				'/bombay-high-court-lawyer-pune/habeas-corpus-petition/' => 'Habeas corpus',
+				'/bombay-high-court-lawyer-pune/writ-of-mandamus-police-directions/' => 'Mandamus: directions to police',
+				'/mpda-detention-pune-habeas-corpus/' => 'MPDA detention',
+				'/bombay-high-court-lawyer-pune/externment-tadipar-order-challenge/' => 'Externment (tadipar)',
 			),
 			'Criminal cases' => array(
 				'/practice-areas/criminal-defence/'                => 'Criminal defence: overview',
@@ -57,7 +65,7 @@ if ( ! function_exists( 'akc_menu_index_html' ) ) {
 		$h .= $a( '/practice-areas/police-custody-remand/', 'Someone arrested? Start here', 'akc-mx-urgent' );
 		foreach ( $groups as $name => $items ) {
 			$h .= '<details' . ( isset( $items[ $path ] ) ? ' open' : '' ) . '><summary>' . esc_html( $name ) . '</summary><div class="akc-mx-sub">';
-			foreach ( $items as $u => $t ) { $h .= $a( $u, $t ); }
+			foreach ( $items as $u => $t ) { $h .= 0 === strpos( $u, 'h:' ) ? '<p class="akc-mx-h">' . esc_html( $t ) . '</p>' : $a( $u, $t ); }
 			$h .= '</div></details>';
 		}
 		foreach ( $links as $u => $t ) { $h .= $a( $u, $t, 'akc-mx-row' ); }
@@ -105,6 +113,8 @@ add_action( 'wp_head', function () { ?>
 .mobile-nav.akc-mx a.akc-mx-urgent[aria-current]{color:#0A1628}
 .akc-mx-foot{margin:22px 0 0;font-size:.9rem;line-height:1.6;color:#AEB9CC}
 .akc-mx a:focus-visible,.akc-mx summary:focus-visible,.akc-mx button:focus-visible{outline:2px solid #E3C565;outline-offset:3px}
+.akc-mx-h{margin:16px 0 2px;font-family:'Inter',system-ui,sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.04em;color:#E3C565}
+[id^="high-court"]{scroll-margin-top:104px}
 /* The logo already links home; this makes room for High Court. */
 .nav-links>li:first-child{display:none}
 html.akc-mx-lock,html.akc-mx-lock body{overflow:hidden}
@@ -119,6 +129,7 @@ add_action( 'wp_footer', function () { ?>
 (function(){
   var m=document.getElementById('akc-mx'),b=document.querySelector('.hamburger');if(!m||!b)return;
   var x=m.querySelector('.mobile-nav-close'),was=false;
+  m.addEventListener('click',function(e){var a=e.target.closest('a[href*="#"]');if(a&&a.pathname===location.pathname){x.click();setTimeout(function(){var t=document.getElementById(a.hash.slice(1));if(t)t.scrollIntoView();},60);}});
   b.setAttribute('aria-controls','akc-mx');b.setAttribute('aria-expanded','false');
   new MutationObserver(function(){
     var o=m.classList.contains('open');if(o===was)return;was=o;

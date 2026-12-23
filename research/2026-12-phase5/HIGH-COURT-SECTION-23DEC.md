@@ -47,3 +47,11 @@ Google Ads volume, India, per month (DataForSEO through Porter, 23 Dec 2026):
 - Inbound links added from 3051, 3070, 2600, 3068, 3069, 2712 (backups in hc-menu-23dec).
 - 7 URLs submitted through Rank Math IndexNow (success). Sitemap was cached without them; cache cleared, all six now listed.
 - Still open: the 2024 Parole Rules have not been read in full.
+
+## High Court sections on existing pages, 23 Dec 2026 (owner request)
+- 2565 `/practice-areas/anticipatory-bail/#high-court`: ABA in the High Court. Sources: Mohammed Rasal C. (SC, 8 Sep 2025; three-judge judgment reserved 7 Oct 2026), ABA 1547/2026 (Bom, 24 Aug 2026).
+- 2575 `/practice-areas/sc-st-atrocities-act-defence/#high-court-appeal`: Section 14A appeal. Sources: Section 14A text; Cri Appeal (St) 9087/2026 (2 Nov 2026); Cri Appeal (St) 24726/2025 (18 Aug 2026); Cri Appeal 418/2025 (29 Oct 2026); Kiran (SC, 1 Sep 2025); Prathvi Raj Chauhan (SC, 2020).
+- 2816: corrected a wrong statement that NDPS/PMLA bail lies only in the High Court.
+- Menu group and the 2814 list are now in four parts: bail, quashing and revision, after conviction, writs. "Bail in economic offences" moved to the Bail group in the menu.
+- Backups: `backups/hc-sections-23dec/`.
+- TO WATCH: Mohammed Rasal judgment. Update #high-court-direct when it is delivered.
