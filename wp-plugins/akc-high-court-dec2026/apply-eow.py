@@ -31,11 +31,11 @@ tbl(['Matter','What to know'],[
 ['Quashing','Section 528 BNSS or Article 226. Possible where the FIR, read as it stands, shows no offence or is a civil dispute given a criminal colour.'],
 ['Frozen bank account','Writ petition, if the police or the trial court do not give relief.']]),
 h3('What the court decided in recent cases'),
-tbl(['Date and case','Result','Why'],[
-['11 June 2026, '+J(123106479,'Anticipatory Bail Application No. 2533 of 2025')+' (MPID)','Refused','Several witnesses described the applicant’s role, and bank records showed substantial commission paid to them.'],
-['7 March 2026, '+J(198793883,'Anticipatory Bail Application No. 195 of 2025')+' (cheating and breach of trust)','Granted','The applicant had interim protection, attended the EOW with a chartered accountant and gave the documents. Custody was not needed.'],
-['8 July 2026, '+J(74850676,'Bail Application No. 106 of 2026')+' (MPID)','Granted','Limited role: added as a director at a spouse’s request, with no material that the applicant induced investors. In custody since July 2025.'],
-['18 November 2026, '+J(132479001,'Writ Petition No. 1489 of 2024')+' (EOW Mumbai)','FIR quashed for three petitioners','A flat-booking money dispute already pending in civil suits. No act was attributed to the petitioners personally; being a director was not enough.']]),
+tbl(['Case','Result and reason'],[
+['11 June 2026, '+J(123106479,'Anticipatory Bail Application No. 2533 of 2025')+' (MPID)','<strong>Refused.</strong> Several witnesses described the applicant’s role, and bank records showed substantial commission paid to them.'],
+['7 March 2026, '+J(198793883,'Anticipatory Bail Application No. 195 of 2025')+' (cheating and breach of trust)','<strong>Granted.</strong> The applicant had interim protection, attended the EOW with a chartered accountant and gave the documents. Custody was not needed.'],
+['8 July 2026, '+J(74850676,'Bail Application No. 106 of 2026')+' (MPID)','<strong>Granted.</strong> Limited role: added as a director at a spouse’s request, with no material that the applicant induced investors. In custody since July 2025.'],
+['18 November 2026, '+J(132479001,'Writ Petition No. 1489 of 2024')+' (EOW Mumbai)','<strong>FIR quashed for three petitioners.</strong> A flat-booking money dispute already pending in civil suits. No act was attributed to the petitioners personally; being a director was not enough.']]),
 p('These are other people’s cases, decided on their own facts. They show one pattern: <strong>your personal role and your documents matter more than the label “economic offence”</strong>. Read more on <a href="/economic-offences-bail-bombay-high-court/">bail in economic offences at the Bombay High Court</a>.'),
 h3('Can the EOW freeze a bank account on its own?'),
 p('This is now argued often, and the rulings do not all go one way:'),
