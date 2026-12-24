@@ -16,6 +16,15 @@ from reportlab.platypus import (
     PageBreak, HRFlowable, KeepTogether
 )
 from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_JUSTIFY, TA_RIGHT
+from corrections import fix, unused
+
+_Paragraph = Paragraph
+def Paragraph(text, style, row=''):
+    text = fix(text.replace('\n', ' '), row.replace('\n', ' '))
+    # characters Helvetica can draw on every device (no unembedded symbol font)
+    for a, b in (('\u2709  ', ''), ('\u260e  ', ''), ('\u2709 ', ''), ('\u260e ', ''), ('\u2717', '\u00d7'), ('\u2714', '\u2022'), ('\u2713', '\u2022'), ('\u25a0', '\u2022'), ('\u25a1', '\u2022'), ('\u25cf', '\u2022'), ('\u2610', '\u2022'), ('\u25cb', '\u2022')):
+        text = text.replace(a, b)
+    return _Paragraph(text, style)
 
 # ─── Brand ────────────────────────────────────────────────────────────────────
 NAVY      = colors.HexColor('#0A1628')
@@ -197,7 +206,7 @@ def _draw_cover(canvas, title, subtitle, guide_num):
     canvas.setFillColor(colors.HexColor('#AAAAAA'))
     canvas.setFont('Helvetica', 9.5)
     canvas.drawCentredString(W/2, H * 0.21, "Bombay High Court  |  District Courts, Pune")
-    canvas.drawCentredString(W/2, H * 0.185, "LLM — Science & Technology Laws (First Class Distinction)  |  Diploma in Cyber Laws")
+    canvas.drawCentredString(W/2, H * 0.185, "B.A. LL.B.  |  LL.M. (Science & Technology Laws)  |  Diploma in Cyber Laws")
     canvas.setFillColor(GOLD)
     canvas.setFont('Helvetica-Bold', 10.5)
     canvas.drawCentredString(W/2, H * 0.14, f"WhatsApp: {WHATSAPP}")
@@ -293,7 +302,7 @@ def make_table(headers, rows, col_widths):
     s = S()
     data = [[Paragraph(h, s['TableHead']) for h in headers]]
     for row in rows:
-        data.append([Paragraph(str(c), s['TableCell']) for c in row])
+        data.append([Paragraph(str(c), s['TableCell'], row=str(row[0])) for c in row])
     t = Table(data, colWidths=col_widths)
     t.setStyle(TableStyle([
         ('BACKGROUND',    (0,0), (-1,0),  NAVY),
@@ -1243,11 +1252,8 @@ def guide_8():
 
     e.append(Spacer(1, 0.4*cm))
     e.append(callout(
-        "Advocate Akash Chikate & Associates practises exclusively in criminal and family law "
-        "at the Bombay High Court and District Courts in Pune. With 27+ publicly available "
-        "Bombay High Court orders, an LLM in Science & Technology Laws, and a Diploma in Cyber Laws, "
-        "the firm brings specialist expertise to serious criminal matters. "
-        f"WhatsApp {WHATSAPP} for a consultation."
+        "Advocate Akash R. Chikate practises in criminal and family law at the Bombay High Court "
+        "and the District Courts in Pune. Office: Shivajinagar, Pune. Email: contact@advocateakashchikate.com."
     ))
     return e
 
@@ -1296,7 +1302,7 @@ if __name__ == '__main__':
     build_doc(
         '07-pocso-defence-guide.pdf',
         'Understanding POCSO\nA Guide for the Accused',
-        'The reversed burden, bail difficulties, special courts,\nand defence options under POCSO 2012',
+        'Statutory presumptions, bail, special courts\nand defence options under POCSO 2012',
         '7', guide_7
     )
     build_doc(
@@ -1306,4 +1312,5 @@ if __name__ == '__main__':
         '8', guide_8
     )
 
+    assert not unused(), unused()
     print(f"\nDone. All PDFs saved to: {OUTPUT_DIR}")
