@@ -124,3 +124,9 @@ Data (VERIFIED, Search Console, India, 24 Nov to 21 Dec): "family lawyer" 313 im
 - Not resolved: two Division Benches differ on frozen accounts (Nagpur 20 Nov 2025; Aurangabad 30 July 2026). State of West Bengal v. Anil Kumar Dey (SC, 10 Dec 2025) upheld Section 102 CrPC freezing alongside the PC Act; it is under the old Code.
 - All six new High Court pages are "Submitted and indexed" (URL Inspection, 24 December).
 - Baseline, Search Console, India, 24 Nov to 21 Dec: "eow lawyer pune" position 5.0 (2578); "mpid act lawyer pune" 11.2; "economic offences lawyer pune" 8.6. Review 7 January.
+
+## NDPS service page (24 December 2026)
+
+- **2569**: corrected the statement that Section 37 can cover intermediate quantity (it covers commercial quantity and Sections 19, 24, 27A). Section 50 does not cover a bag. Situation table, five 2026 orders (three granted, two refused), four new questions, new title. No call box added. Link from 2566.
+- Orders read on Indian Kanoon: 29210000, 170482685, 179801363, 3834659, 62147293.
+- Baseline 24 Nov to 22 Dec: "ndps lawyer pune" 23 impressions, position 22.2; "ndps act lawyer pune" 18, 17.0. Live check on 24 December (mobile, Pune): "ndps lawyer in pune" 9th organic result.
