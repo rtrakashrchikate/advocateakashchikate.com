@@ -90,3 +90,15 @@ SERP check: "how to apply for divorce in pune", mobile, Pune: site 10th organic,
 - Links to the divorce guide from 2573, 2606, 2829. 2829: "mandatory cooling-off period" corrected.
 - Sources read: Hindu Marriage Act (IK 590166), Family Courts Act (373687), 68963893, 37623680, 117541087. "2 to 5 years" for contested cases is an estimate carried over from the old page.
 - Undo: restore content (and meta) from `advocateakashchikate.com-audit/backups/divorce-hindi-24dec/`.
+
+## 24 Dec 2026: discharge applications, with a High Court section
+
+Data (VERIFIED, Search Console, India, 24 Nov to 21 Dec): "discharge application in bnss in hindi" 90 impressions, position 5.1, 1 click; "discharge application lawyer pune" 72, 12.7, 0; "discharge application" 37, 5.9, 0. Live mobile SERP Pune, 24 Dec: 2582 is 2nd organic, below a map pack. Volumes (ESTIMATED): discharge application 590, discharge petition 590 a month.
+
+- **2582**: wrong section corrected (old Section 245 CrPC is Section 268 BNSS, not 272). Added section and time-limit table, corrected test, `#high-court` section, FAQs, call box.
+- **2600**: corrected the discharge test, the "unreliable witnesses" ground, the State's remedy (revision) and timing. New Hindi section `#hindi`.
+- Links: menu ("Discharge refused", under Quashing and revision), 2814, 3559.
+- Judgments read: IK 1360078, 133099424, 7496, 172610348, 11052679 (Kerala), 48626483 (Karnataka), 190743900 and 27663981 (Bombay HC, revisions allowed).
+- NOT FOUND: a Bombay High Court or Supreme Court ruling on whether the 60 days is mandatory. Page says to treat 60 days as the deadline.
+- "High court criminal lawyer" searches still land on 2568, which already links to 2814. No change; review on 7 January.
+- Undo: `advocateakashchikate.com-audit/backups/discharge-24dec/`; remove the menu line in snippet 44 and flush.

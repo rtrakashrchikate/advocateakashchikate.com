@@ -26,6 +26,7 @@ if ( ! function_exists( 'akc_menu_index_html' ) ) {
 				'h:2' => 'Quashing and revision',
 				'/practice-areas/fir-quashing/' => 'FIR quashing',
 				'/bombay-high-court-lawyer-pune/criminal-revision/' => 'Criminal revision',
+				'/practice-areas/discharge-application/#high-court' => 'Discharge refused',
 				'h:3' => 'After conviction',
 				'/practice-areas/criminal-appeals-suspension-of-sentence/' => 'Appeal and suspension of sentence',
 				'/bombay-high-court-lawyer-pune/parole-furlough-rejected/' => 'Parole and furlough',
