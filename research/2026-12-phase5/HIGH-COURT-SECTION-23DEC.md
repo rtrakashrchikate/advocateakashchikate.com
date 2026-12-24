@@ -113,3 +113,14 @@ Data (VERIFIED, Search Console, India, 24 Nov to 21 Dec): "family lawyer" 313 im
 - Judgments read: IK 70905829 (Full Bench, 1 Dec 2016, 90 days), 144321934 (28 Jan 2026), 190868348 (22 Dec 2026).
 - Google index check (Search Console, 24 Dec): criminal-revision and externment pages are "Submitted and indexed", last crawled 23 Dec. The other four were not checked. Ryze plan has ended; Porter was used.
 - Undo: `advocateakashchikate.com-audit/backups/family-24dec/`.
+
+## EOW and frozen accounts (24 December 2026)
+
+- **2578** EOW service page: new title, situation table, `#high-court` section, FAQs, call box. Forgery sections corrected to 336, 338 and 340 BNS.
+- **2598** EOW guide: corrected the warrant, lawyer-presence, silence and Article 20(3) statements (Sections 35(3)/(5)/(6), 38, 94, 180(2) BNSS; Kathi Kalu Oghad). Money laundering and insider trading moved to ED/SEBI. New section on which EOW office sent the notice. No office address given: no official source could be read.
+- **2913, 3202 (Hindi), 2939 (Marathi)** frozen account pages: Section 106 versus Section 107 BNSS added, with the contrary ruling.
+- Links from 2827 and 2814.
+- Orders read on Indian Kanoon: 156452356, 123106479, 198793883, 74850676, 132479001, 54011511, 189509853, 161074351.
+- Not resolved: two Division Benches differ on frozen accounts (Nagpur 20 Nov 2025; Aurangabad 30 July 2026). State of West Bengal v. Anil Kumar Dey (SC, 10 Dec 2025) upheld Section 102 CrPC freezing alongside the PC Act; it is under the old Code.
+- All six new High Court pages are "Submitted and indexed" (URL Inspection, 24 December).
+- Baseline, Search Console, India, 24 Nov to 21 Dec: "eow lawyer pune" position 5.0 (2578); "mpid act lawyer pune" 11.2; "economic offences lawyer pune" 8.6. Review 7 January.
