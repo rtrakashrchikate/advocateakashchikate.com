@@ -32,7 +32,7 @@ add_filter( 'the_content', function ( $content ) {
 
 add_action( 'wp_head', function () {
     if ( ! is_singular( [ 'post', 'practice_area' ] ) ) return;
-    echo "<style id='akc-qa-css'>.akc-qa{margin:0 0 1.75rem!important;border-left-width:4px}.akc-qa .akc-qa-title{font-size:1.1rem!important;margin:0 0 .5rem!important}.akc-qa p{margin:0}.akc-qa .akc-qa-src{margin-top:.6rem;font-size:.85rem}</style>\n";
+    echo "<style id='akc-qa-css'>.akc-qa{margin:0 0 1.75rem!important;border-left-width:4px}.akc-qa .akc-qa-title{font-size:1.1rem!important;margin:0 0 .5rem!important}.akc-qa p{margin:0}.article-body .akc-cta-note p,.article-body .akc-cta-note strong{color:#fff}article>div>p[style*='--gray-400'],article>div>p[style*='--gray-400'] strong{color:#4b5563!important}aside a[style*='/contact/'],aside>div>a[style*='text-align: center'],aside>div>a[style*='text-align:center']{color:#d5dae6}.akc-qa .akc-qa-src{margin-top:.6rem;font-size:.85rem}</style>\n";
 }, 99 );
 
 function akc_ct_source_links( $list ) {
