@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "transactionId": "1798138389448187159-0",
+  "skills": {
+    "unlighthouse": {
+      "source": {
+        "type": "remote",
+        "source": "harlan-zw/unlighthouse/unlighthouse",
+        "commit_sha": "8fca90283cd5dad8c763fe6d93e27112be91161f",
+        "skill_path": "packages/unlighthouse/skills/unlighthouse"
+      },
+      "sourceStatus": {
+        "type": "verified",
+        "artifact_id": "sha256:5a43f6cc929fee24b3b53c8ac21a2e7f0aef1dcb7dc014e1963ff9d2affed276",
+        "content_sha256": "5a43f6cc929fee24b3b53c8ac21a2e7f0aef1dcb7dc014e1963ff9d2affed276",
+        "installed_sha256": "95cefbb0270d3fd9d4e57609615857f49a77c979cf49c1a1af992d193d9c3eb9",
+        "attestation_key_id": "skilld-production-2026-11"
+      },
+      "targets": [
+        {
+          "agent": "claude-code",
+          "mode": "copy"
+        }
+      ]
+    }
+  }
+}
