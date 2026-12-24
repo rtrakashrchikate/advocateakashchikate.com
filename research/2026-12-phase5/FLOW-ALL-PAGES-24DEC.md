@@ -231,4 +231,4 @@
 
 ## Author box
 
-The box on all posts printed the edit date as "Last reviewed" under "Written and reviewed by". Changed to "Published by" and "Page updated". Hindi posts now get Hindi text instead of Marathi. 25 articles still carry an in-text "Reviewed by ... December 2026" line: owner to confirm.
+The box on all posts printed the edit date as "Last reviewed" under "Written and reviewed by". Changed to "Published by" and "Page updated". Hindi posts now get Hindi text instead of Marathi. 25 articles carry an in-text "Reviewed by ... December 2026" line: the owner confirmed on 24 December 2026 that they reviewed these, so the lines stay. This does not cover the 27 new quick answers or later edits.
