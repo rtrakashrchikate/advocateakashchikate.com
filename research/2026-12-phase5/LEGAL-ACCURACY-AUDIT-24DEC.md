@@ -11,3 +11,11 @@ Why: two older pages (divorce, discharge) had wrong law. All 210 published items
 - **Undo:** `advocateakashchikate.com-audit/backups/legal-fixes-24dec/` (pages) and `guides-24dec/` (PDFs and plugin files).
 
 - Note: the admin email is removed from the backup copy of akc-lead-magnets.php. Put it back (wp_mail line) if that file is ever restored.
+
+## Second pass, same day (owner: "Go ahead")
+
+Read in full: 2593, 2597, 2599, 2601, 2607, 2828, 2829, 2592, 2812. Corrected: 2593 (appeal, annual report, training, Presiding Officer), 2599 (limits follow the amount paid, fee, time target), 2607 (notice not compulsory for consumer cases), 2592 (one month, Section 142(2) court, security cheque, notice service, settlement), 2601 (repeated words only). No change needed: 2597, 2828, 2829, 2812.
+- Kept: "free consultation" and similar wording, under the owner's 19 November decision.
+- 2592 is a correction only; Section 138 promotion stays paused.
+- Not verified: current address of the Pune District Consumer Commission and current consumer filing fee; the page tells readers to check.
+- All passages: `wp-plugins/akc-legal-fixes-dec2026/fixes2.py`. Undo: `backups/legal-fixes2-24dec/`.
