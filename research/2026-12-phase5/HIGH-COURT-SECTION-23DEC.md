@@ -102,3 +102,14 @@ Data (VERIFIED, Search Console, India, 24 Nov to 21 Dec): "discharge application
 - NOT FOUND: a Bombay High Court or Supreme Court ruling on whether the 60 days is mandatory. Page says to treat 60 days as the deadline.
 - "High court criminal lawyer" searches still land on 2568, which already links to 2814. No change; review on 7 January.
 - Undo: `advocateakashchikate.com-audit/backups/discharge-24dec/`; remove the menu line in snippet 44 and flush.
+
+## 24 Dec 2026: family and divorce service page, with a High Court section
+
+Data (VERIFIED, Search Console, India, 24 Nov to 21 Dec): "family lawyer" 313 impressions, position 7.5, 1 click, on the advice article 2829; "family lawyer in pune" 9, position 26, same article. The service page 2573 did not appear in these rows. Volume (ESTIMATED): "family lawyer in pune" and "divorce lawyer in pune" are one group, about 2,400 a month. Live SERP: service pages and directories, no guides.
+
+- **2573**: new title and description, "what do you need" table, Section 144 BNSS corrected (a husband cannot claim), Section 19 HMA courts, `#high-court` section, FAQs, call box.
+- **2829**: link near the top to 2573. Title kept, because the page ranks for "family lawyer".
+- **2814**: row for Family Court appeal and transfer.
+- Judgments read: IK 70905829 (Full Bench, 1 Dec 2016, 90 days), 144321934 (28 Jan 2026), 190868348 (22 Dec 2026).
+- Google index check (Search Console, 24 Dec): criminal-revision and externment pages are "Submitted and indexed", last crawled 23 Dec. The other four were not checked. Ryze plan has ended; Porter was used.
+- Undo: `advocateakashchikate.com-audit/backups/family-24dec/`.
