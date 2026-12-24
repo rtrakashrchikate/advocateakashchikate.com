@@ -77,3 +77,16 @@ Google Ads volume, India, per month (DataForSEO through Porter, 23 Dec 2026):
 - Google listing 2716754342383561910: 5 services added (Bail in Bombay High Court; SC/ST Act Appeal; Criminal Writ Petition; Externment and MPDA; Parole and Furlough). Total 35. The 30 earlier services were sent back unchanged. Undo: remove these five.
 - SERP check, "bombay high court criminal lawyer", mobile, Pune, 24 Dec: this site is not in the first 10 organic results; the map pack shows only Mumbai offices.
 - Backups: `backups/hc-next-24dec/`.
+
+## 24 Dec 2026: divorce guide and Hindi High Court bail timing (chosen from Search Console)
+
+Data (VERIFIED, Search Console 24 Nov to 21 Dec): `/how-to-file-divorce-pune/` 499 India impressions, position 8.7, 4 clicks. Hindi "high court se jamanat kitne din mein hoti hai" 56 impressions, position 7.2, 0 clicks.
+Volumes (ESTIMATED, DataForSEO, India, per month): divorce procedure 9,900; how to file divorce 6,600; divorce process in india 6,600; how to apply for divorce 2,900; contested divorce 1,900.
+SERP check: "how to apply for divorce in pune", mobile, Pune: site 10th organic, below an AI Overview.
+
+- **2591** rebuilt, same URL and H1. Corrected: husband cannot claim under Section 144 BNSS; 18 months runs from filing; waiver tests. Added Section 19 courts, Section 14, 13(1A), 21B, 24 to 26, documents, FAQs.
+- **2919** new Hindi section `#high-court-din`.
+- **2814** new row in the rulings table: Anna Waman Bhalerao v. State of Maharashtra (SC, 12 Sept 2025, para 18): two months preferred.
+- Links to the divorce guide from 2573, 2606, 2829. 2829: "mandatory cooling-off period" corrected.
+- Sources read: Hindu Marriage Act (IK 590166), Family Courts Act (373687), 68963893, 37623680, 117541087. "2 to 5 years" for contested cases is an estimate carried over from the old page.
+- Undo: restore content (and meta) from `advocateakashchikate.com-audit/backups/divorce-hindi-24dec/`.
