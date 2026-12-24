@@ -130,3 +130,10 @@ Data (VERIFIED, Search Console, India, 24 Nov to 21 Dec): "family lawyer" 313 im
 - **2569**: corrected the statement that Section 37 can cover intermediate quantity (it covers commercial quantity and Sections 19, 24, 27A). Section 50 does not cover a bag. Situation table, five 2026 orders (three granted, two refused), four new questions, new title. No call box added. Link from 2566.
 - Orders read on Indian Kanoon: 29210000, 170482685, 179801363, 3834659, 62147293.
 - Baseline 24 Nov to 22 Dec: "ndps lawyer pune" 23 impressions, position 22.2; "ndps act lawyer pune" 18, 17.0. Live check on 24 December (mobile, Pune): "ndps lawyer in pune" 9th organic result.
+
+## Two articles published (24 December 2026)
+
+- 3515 `/grounds-of-arrest-in-writing-section-47-bnss/` and 3525 `/cctv-footage-criminal-case-section-94-bnss/`: published after the owner said they had read them.
+- Changed before publishing: 3525 named and linked a POCSO matter; now case number and date only, paraphrased. 3515: "Two related duties" corrected to three.
+- All 18 quotations machine-checked against the judgments and the BNSS.
+- Linked from 2587, 2904 and 2920.
