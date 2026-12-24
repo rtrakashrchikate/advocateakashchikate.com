@@ -70,3 +70,10 @@ Google Ads volume, India, per month (DataForSEO through Porter, 23 Dec 2026):
 - Child cases are cited by number and date only: no names, no links, no identifying facts. Keep this rule for any later POCSO content.
 - Links from 2570, 3084, 2814 and the menu.
 - Volume (India, month): pocso act 201,000; is pocso bailable 210; pocso bail 110; pocso act bail 110; bail in pocso act 50.
+
+## 24 Dec 2026 ("Next")
+- 24-hour rule (Sujit Das, SC, 5 Nov 2026) added to 2587, 2818, 2904, 2568, 2566, 3489 (Hindi), 2919 (Hindi). 2587 told readers to count from the arrest time; corrected to the time first held. Not changed: 2915, 2719, 2923, 2616, 2626, 2473 (short mentions, not wrong).
+- 2814: "Recent rulings that affect High Court matters" table; NDPS, MCOCA and POCSO links now go to the High Court sections.
+- Google listing 2716754342383561910: 5 services added (Bail in Bombay High Court; SC/ST Act Appeal; Criminal Writ Petition; Externment and MPDA; Parole and Furlough). Total 35. The 30 earlier services were sent back unchanged. Undo: remove these five.
+- SERP check, "bombay high court criminal lawyer", mobile, Pune, 24 Dec: this site is not in the first 10 organic results; the map pack shows only Mumbai offices.
+- Backups: `backups/hc-next-24dec/`.
