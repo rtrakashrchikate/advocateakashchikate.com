@@ -228,3 +228,7 @@
 | /case-results/child-trafficking-bail-section-370-bhc-2025/ | 10 | 10 | 0 | 0 | - | L_in, L_out, O_q, W_cta, W_trust |
 | /case-results/interim-protection-eow-financial-fraud-bhc-2025/ | 11 | 11 | 0 | 0 | - | L_src, O_q, W_cta, W_trust |
 | /case-results/anticipatory-bail-sc-st-act-bhc-2025-sayyed/ | 11 | 11 | 0 | 0 | - | L_out, O_q, W_cta, W_trust |
+
+## Author box
+
+The box on all posts printed the edit date as "Last reviewed" under "Written and reviewed by". Changed to "Published by" and "Page updated". Hindi posts now get Hindi text instead of Marathi. 25 articles still carry an in-text "Reviewed by ... December 2026" line: owner to confirm.
