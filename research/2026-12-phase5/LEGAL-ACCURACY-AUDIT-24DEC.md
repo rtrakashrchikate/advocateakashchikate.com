@@ -9,3 +9,5 @@ Why: two older pages (divorce, discharge) had wrong law. All 210 published items
 - **Eight free PDF guides rebuilt:** `lead-magnets/corrections.py`, built by `create_pdfs.py`. Worst error: guide 6 said Section 85 BNS can be compounded. Guide 4 had the wrong methamphetamine quantities and default bail period. Live version 1.1.0. Download page wording fixed in akc-lead-magnets.php.
 - **Not read in this pass:** 2593 POSH, 2597 IP, 2599 consumer, 2601 and 2829 choosing a lawyer (2829 partly), 2607 legal notice, 2828 fees. 2592 cheque bounce says "30 days" where Section 142 says one month: not changed, Section 138 work is paused.
 - **Undo:** `advocateakashchikate.com-audit/backups/legal-fixes-24dec/` (pages) and `guides-24dec/` (PDFs and plugin files).
+
+- Note: the admin email is removed from the backup copy of akc-lead-magnets.php. Put it back (wp_mail line) if that file is ever restored.

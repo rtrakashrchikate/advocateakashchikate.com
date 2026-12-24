@@ -715,7 +715,7 @@ function akc_lm_handle_submit() {
     $admin_message .= "Email:  " . $email . "\n";
     $admin_message .= "Time:   " . current_time( 'mysql' ) . "\n\n";
     $admin_message .= "View all leads: " . admin_url( 'admin.php?page=akc-lead-magnets' ) . "\n";
-    wp_mail( 'advakashchikate@yahoo.com', $admin_subject, $admin_message );
+    wp_mail( 'ADMIN_EMAIL_REMOVED', $admin_subject, $admin_message );
 
     wp_send_json_success( [
         'pdf_url' => $pdf_url,
