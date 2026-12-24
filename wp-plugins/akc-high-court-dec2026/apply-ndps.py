@@ -37,6 +37,7 @@ h3('Nothing was found on me. Can I still be arrested?'),p('Yes. Police often add
 h3('Which court hears NDPS cases in Pune?'),p('Offences punishable with more than three years go to the Special NDPS Court at the District and Sessions Court, Shivajinagar. Small quantity and consumption cases can go before a Magistrate. After the Special Court, a bail application can be filed in the Bombay High Court, Mumbai.'),
 h3('My child is a student and was caught with a small quantity. What now?'),p('Get the panchnama and check the drug, the weight and the section used. Small quantity carries up to one year, and consumption alone up to six months or one year depending on the drug. Bail follows the ordinary rules. Section 64A can protect a person who volunteers for and completes de-addiction treatment. Do not sign blank or unread papers.'),
 h3('Does an earlier NDPS case stop bail?'),p('Not automatically, but it makes it harder, because in commercial quantity cases the court must be satisfied that the person is not likely to offend while on bail. Disclose earlier cases honestly and state their result.')])
+c=rep(c,'<h2 id="recent-orders">','<h2 id="recent-orders" style="scroll-margin-top:104px;">')
 c=c.rstrip()+'\n\n'+faq+'\n'
 b=get('practice_area',2566); m='<h2>'; 
 O={('practice_area',2569):c}
