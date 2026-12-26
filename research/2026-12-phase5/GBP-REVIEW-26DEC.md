@@ -36,3 +36,12 @@ Not in the map box of 3 for "criminal lawyer in pune" or "criminal lawyer in shi
 
 ## Not done
 Pimple Gurav's 102 services still cite IPC/CrPC and use words such as "expert". Services did not show in the public listing data, so this is low priority.
+
+# Follow-up, same day
+- Owner decision: do NOT reply to the one-star review of 14 Dec. Do not raise again unless asked.
+- Services sent in bulk. Shivajinagar 35 to 40: three texts corrected ("Felony", "Criminal Defence in Pune", "Bail and Anticipatory Bail in Pune"); added Discharge Application, SC/ST Atrocities Act Defence, 498A FIR Quashing after Settlement, Divorce for NRI Couples, Consumer Commission Cases.
+- Pimple Gurav: 102 kept; descriptions rewritten with BNS/BNSS sections, claims removed, blanks filled; some names updated to the new section numbers. BNS and BNSS section numbers checked against the Acts; family-law sections (HMA 9 to 13B, 24, 25; Family Courts Act 19) written from knowledge, not re-opened today.
+- Section 138 entry only had the word "Expert" removed.
+- Business description NOT changed (owner declined earlier).
+- Categories: cannot be changed through Porter. Recommended: add "Family Lawyer" to Shivajinagar. Rest is fine.
+- Products: no tool access. Text to paste: GBP-PRODUCTS-TO-PASTE.md.
