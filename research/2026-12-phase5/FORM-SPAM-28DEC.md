@@ -11,3 +11,5 @@ Phone format check (Indian mobile or landline; + country code for others); hidde
 
 Tests with email off: two real-visitor runs sent (Indian and UK number); 9-digit phone, link, and two direct bot posts refused. Test entries deleted; temporary test switch cleared.
 Undo: turn off snippet 45. Next step if spam returns: Cloudflare Turnstile (needs the owner's free keys).
+
+Owner approved: 132 old bot entries moved to Flamingo > Spam (85 flood address, 31 invalid phone, 16 identical message); 8 left in the inbox. IDs in form-spam-moved-ids-28dec.json; set post_status back to publish to undo. The time stamp Flamingo uses to clear spam after 30 days was not set, so these are not auto-cleared.
