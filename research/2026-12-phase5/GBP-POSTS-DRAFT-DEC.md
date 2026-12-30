@@ -44,6 +44,8 @@
 
 **Link:** /how-to-check-fir-registered-against-you-maharashtra/
 
+**Published 30 Dec 2026, 13:03 IST:** localPost 8890453345735051944 (state PROCESSING at creation). Link checked first: 200. Not posted earlier.
+
 > Worried that an FIR may have been registered against you in Pune or anywhere in Maharashtra? You can check:
 >
 > 1. Search the Maharashtra Police citizen portal (citizen.mahapolice.gov.in) by district, police station and date.
